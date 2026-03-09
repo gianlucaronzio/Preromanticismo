@@ -1,0 +1,1045 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Il Preromanticismo in Europa | App Educativa Multilingue</title>
+<meta name="description" content="App educativa interattiva sul Preromanticismo europeo (1740–1800): caratteri generali, geografia, temi chiave, opere, Italia, arte, glossario e quiz in 20 domande. Disponibile in italiano, inglese, francese e tedesco.">
+<meta name="keywords" content="preromanticismo, preromanticism, préromantisme, Vorromantik, Foscolo, Goethe, Rousseau, Sturm und Drang, Sublime, Ossian, letteratura europea, XVIII secolo">
+<meta name="author" content="preromanticismo-europa">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://your-username.github.io/preromanticismo-europa/">
+
+<!-- Open Graph / Social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://your-username.github.io/preromanticismo-europa/">
+<meta property="og:title" content="Il Preromanticismo in Europa — App Educativa Multilingue">
+<meta property="og:description" content="App interattiva su Preromanticismo, Sturm und Drang, Sublime, Ossian, Foscolo. 9 sezioni, 4 lingue, quiz in 20 domande.">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Il Preromanticismo in Europa — App Educativa Multilingue">
+<meta name="twitter:description" content="App interattiva su Preromanticismo europeo: 9 sezioni, 4 lingue (IT/EN/FR/DE), quiz 20 domande.">
+
+<!-- Theme color for mobile browsers -->
+<meta name="theme-color" content="#1a1208"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet"><style>
+:root {
+  --ink: #1a1208;
+  --parchment: #f5edd8;
+  --parchment-dark: #e8d9b8;
+  --sepia: #8b6914;
+  --sepia-light: #c49a3a;
+  --rust: #8b3a1a;
+  --forest: #2d4a2d;
+  --storm: #3a4a5c;
+  --mist: #8fa0b0;
+  --accent: #c4302b;
+  --gold: #d4a017;
+  --shadow: rgba(26,18,8,0.18);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Crimson Pro', serif;
+  background: var(--parchment);
+  color: var(--ink);
+  min-height: 100vh;
+  background-image:
+    url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='60' height='60' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+}
+
+/*  LANGUAGE BAR  */
+#lang-bar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: var(--ink);
+  display: flex; justify-content: flex-end; align-items: center;
+  padding: 6px 24px; gap: 6px;
+  border-bottom: 2px solid var(--gold);
+}
+.lang-btn {
+  background: transparent; border: 1px solid var(--mist);
+  color: var(--parchment); font-family: 'Crimson Pro', serif;
+  font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;
+  padding: 3px 10px; cursor: pointer; border-radius: 2px;
+  transition: all .25s;
+}
+.lang-btn:hover, .lang-btn.active {
+  background: var(--gold); border-color: var(--gold); color: var(--ink);
+}
+
+/*  HERO  */
+#hero {
+  position: relative; text-align: center;
+  padding: 120px 20px 60px;
+  background: linear-gradient(160deg, #1a1208 0%, #2d1f08 40%, #3a2a0a 100%);
+  overflow: hidden;
+}
+#hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.015' numOctaves='6' seed='5'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23n)' opacity='0.25'/%3E%3C/svg%3E");
+  opacity: .4;
+}
+
+#hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.4rem, 6vw, 5rem);
+  font-weight: 900; font-style: italic;
+  color: var(--parchment);
+  line-height: 1.1;
+  text-shadow: 0 4px 24px rgba(0,0,0,.5);
+  animation: slideUp .9s ease;
+  position: relative;
+}
+#hero h1 span { color: var(--gold); }
+#hero .subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1rem, 2.5vw, 1.4rem);
+  color: var(--mist); margin-top: 14px; font-style: italic;
+  letter-spacing: 1px; animation: fadeIn 1.4s ease;
+  position: relative;
+}
+.hero-divider {
+  width: 120px; height: 2px; background: var(--gold);
+  margin: 24px auto; opacity: .6;
+}
+
+/*  NAV  */
+#main-nav {
+  background: var(--ink);
+  position: sticky; top: 30px; z-index: 90;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0;
+  border-bottom: 3px solid var(--gold);
+  box-shadow: 0 4px 20px var(--shadow);
+}
+.nav-btn {
+  background: transparent; border: none;
+  color: var(--parchment-dark);
+  font-family: 'Crimson Pro', serif;
+  font-size: 0.82rem; font-weight: 600;
+  letter-spacing: 0.8px; text-transform: uppercase;
+  padding: 14px 16px; cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: all .25s; white-space: nowrap;
+  position: relative; top: 3px;
+}
+.nav-btn:hover { color: var(--gold); }
+.nav-btn.active { color: var(--gold); border-bottom-color: var(--gold); }
+
+/*  SECTIONS  */
+.section { display: none; animation: fadeIn .5s ease; }
+.section.active { display: block; }
+
+.content-wrapper {
+  max-width: 960px; margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.section-header {
+  text-align: center; margin-bottom: 48px;
+}
+.section-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 700; font-style: italic;
+  color: var(--ink);
+  border-bottom: 2px solid var(--gold);
+  display: inline-block; padding-bottom: 12px;
+}
+.section-header p {
+  font-size: 1.15rem; color: #5a4a2a;
+  margin-top: 16px; font-style: italic;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* Cards */
+.card-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px; margin: 32px 0;
+}
+.card {
+  background: #fff9ee;
+  border: 1px solid var(--parchment-dark);
+  border-radius: 6px;
+  padding: 28px 24px;
+  box-shadow: 0 2px 16px var(--shadow);
+  position: relative; overflow: hidden;
+  transition: transform .3s, box-shadow .3s;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 32px var(--shadow); }
+.card::before {
+  content: ''; position: absolute; top: 0; left: 0;
+  width: 4px; height: 100%; background: var(--gold);
+}
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem; margin-bottom: 10px; color: var(--rust);
+}
+.card p { font-size: 1rem; line-height: 1.7; color: #3a2a0a; }
+
+
+/* Prose */
+.prose {
+  font-size: 1.1rem; line-height: 1.85;
+  color: #2a1e08;
+  max-width: 720px; margin: 0 auto;
+}
+.prose h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem; color: var(--rust);
+  margin: 32px 0 12px; border-left: 3px solid var(--gold); padding-left: 14px;
+}
+.prose p { margin-bottom: 18px; }
+.prose blockquote {
+  background: #fff4e0; border-left: 4px solid var(--gold);
+  padding: 18px 22px; margin: 24px 0; font-style: italic;
+  border-radius: 0 6px 6px 0; font-size: 1.08rem;
+  box-shadow: 0 2px 10px var(--shadow);
+}
+.prose blockquote cite {
+  display: block; margin-top: 8px; font-size: 0.9rem;
+  color: var(--sepia); font-style: normal; font-weight: 600;
+}
+
+/* Two columns */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+@media(max-width:640px){ .two-col { grid-template-columns: 1fr; } }
+
+/* Contrast boxes */
+.contrast-box {
+  background: linear-gradient(135deg, #fff9ee 60%, #fdf0d5 100%);
+  border: 1px solid var(--parchment-dark);
+  border-radius: 8px; padding: 32px;
+  box-shadow: 0 2px 16px var(--shadow);
+}
+.contrast-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem; margin-bottom: 14px;
+}
+.contrast-box.reason h3 { color: var(--storm); }
+.contrast-box.sentiment h3 { color: var(--rust); }
+
+/* Tag pills */
+.tag { display: inline-block; background: var(--parchment-dark);
+  border: 1px solid var(--sepia-light); border-radius: 20px;
+  padding: 3px 12px; font-size: 0.82rem; margin: 3px; color: var(--sepia);
+  font-family: 'Crimson Pro', serif; font-weight: 600;
+}
+
+/* Map section */
+.geo-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 20px; }
+.geo-card {
+  border-radius: 8px; padding: 24px;
+  position: relative; overflow: hidden;
+}
+.geo-card.gb { background: linear-gradient(135deg,#1a2a3a,#2d4a5c); color: #e0eef8; }
+.geo-card.de { background: linear-gradient(135deg,#1a2d1a,#2d4a2d); color: #e0f0e0; }
+.geo-card.fr { background: linear-gradient(135deg,#2d1a2a,#4a1a2a); color: #f0e0e8; }
+.geo-card.it { background: linear-gradient(135deg,#2d1a00,#4a2d00); color: #f5e8c8; }
+.geo-card.de2 { background: linear-gradient(135deg,#1a1a2d,#2a2a4a); color: #e0e0f5; }
+.geo-card h3 { font-family:'Playfair Display',serif; font-size:1.2rem; margin-bottom:10px; }
+
+.geo-card p { font-size:0.95rem; line-height:1.6; opacity:.9; }
+
+/* Works */
+.work-item {
+  display: flex; gap: 20px; margin-bottom: 28px;
+  padding: 24px; background: #fff9ee;
+  border-radius: 6px; border: 1px solid var(--parchment-dark);
+  box-shadow: 0 2px 10px var(--shadow);
+  transition: transform .3s;
+}
+.work-item:hover { transform: translateX(6px); }
+.work-year {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem; color: var(--gold); font-style: italic;
+  min-width: 60px; text-align: center; line-height: 1;
+  padding-top: 4px;
+}
+.work-info h3 { font-family:'Playfair Display',serif; font-size:1.15rem; color:var(--rust); margin-bottom:6px; }
+.work-info p { font-size:0.97rem; line-height:1.65; }
+.work-info .author { font-size:0.88rem; color:var(--sepia); font-weight:600; margin-bottom:6px; }
+
+/* Author cards */
+.author-card {
+  background: #fff9ee;
+  border: 1px solid var(--parchment-dark);
+  border-radius: 8px; padding: 28px;
+  box-shadow: 0 2px 14px var(--shadow);
+  margin-bottom: 28px;
+  position: relative;
+}
+.author-card::after {
+  content: attr(data-dates);
+  position: absolute; top: 18px; right: 18px;
+  font-size: 0.82rem; color: var(--sepia);
+  font-family: 'Cormorant Garamond', serif; font-style: italic;
+}
+.author-card h3 {
+  font-family:'Playfair Display',serif;
+  font-size:1.35rem; color:var(--rust); margin-bottom:10px;
+}
+.author-card .role {
+  font-size:0.85rem; background:var(--gold); color:var(--ink);
+  display:inline-block; padding:2px 10px; border-radius:20px;
+  font-weight:700; margin-bottom:12px;
+}
+
+/* Art section */
+.art-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:28px; }
+.art-card {
+  background: #fff9ee;
+  border: 1px solid var(--parchment-dark);
+  border-radius: 10px; overflow: hidden;
+  box-shadow: 0 3px 16px var(--shadow);
+  transition: transform .3s, box-shadow .3s;
+  display: flex; flex-direction: column;
+  position: relative;
+}
+.art-card:hover { transform: translateY(-5px); box-shadow: 0 12px 36px var(--shadow); }
+.art-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0;
+  height: 3px; background: linear-gradient(90deg, var(--rust), var(--gold));
+}
+.art-header {
+  padding: 22px 22px 16px;
+  border-bottom: 1px solid var(--parchment-dark);
+}
+.art-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem; font-style: italic;
+  color: var(--ink); line-height: 1.3;
+  margin-bottom: 8px;
+}
+.art-author {
+  font-family: 'Crimson Pro', serif;
+  font-size: 0.92rem; font-weight: 600;
+  color: var(--rust); margin-bottom: 3px;
+}
+.art-date {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.85rem; font-style: italic;
+  color: var(--sepia-light); letter-spacing: 0.5px;
+}
+.art-body {
+  padding: 16px 22px 20px; flex: 1;
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.art-desc {
+  font-size: 0.93rem; color: #5a4030; line-height: 1.65;
+  font-family: 'Crimson Pro', serif; flex: 1;
+}
+.art-footer {
+  margin-top: 14px; padding-top: 12px;
+  border-top: 1px solid var(--parchment-dark);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.art-tag {
+  font-size: 0.75rem; font-family: 'Crimson Pro', serif;
+  font-weight: 600; color: var(--sepia);
+  background: var(--parchment-dark); border-radius: 20px;
+  padding: 2px 10px; letter-spacing: 0.3px;
+}
+.art-links {
+  display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+}
+.art-link {
+  font-size: 0.76rem; font-family: 'Crimson Pro', serif; font-weight: 700;
+  text-decoration: none; letter-spacing: 0.4px; text-transform: uppercase;
+  padding: 4px 10px; border-radius: 3px;
+  transition: all .2s; white-space: nowrap;
+  display: inline-flex; align-items: center; gap: 4px;
+}
+.art-link.view {
+  color: #fff; background: var(--rust);
+  border: 1px solid var(--rust);
+}
+.art-link.view:hover { background: #6e2a10; border-color: #6e2a10; }
+
+/* Glossary */
+.glossary-item {
+  padding: 20px 0; border-bottom: 1px solid var(--parchment-dark);
+}
+.glossary-item:last-child { border-bottom: none; }
+.glossary-term {
+  font-family:'Playfair Display',serif; font-size:1.2rem;
+  color:var(--rust); margin-bottom:8px; font-style:italic;
+}
+.glossary-def { font-size:1rem; line-height:1.7; }
+
+/* Neo comparison */
+.neo-table {
+  width:100%; border-collapse:collapse; margin:24px 0;
+  font-size:0.97rem;
+}
+.neo-table th {
+  background:var(--ink); color:var(--gold);
+  font-family:'Playfair Display',serif;
+  padding:14px 18px; text-align:left; font-style:italic;
+}
+.neo-table td {
+  padding:12px 18px; border-bottom:1px solid var(--parchment-dark);
+  vertical-align:top; line-height:1.6;
+}
+.neo-table tr:nth-child(even) td { background:#fff9ee; }
+.neo-table tr:hover td { background:#fff4d9; }
+.neo-table td:first-child { font-weight:600; color:var(--sepia); }
+
+/* Quiz */
+#quiz-section .content-wrapper { max-width:720px; }
+.quiz-progress {
+  display:flex; gap:4px; flex-wrap:wrap; margin-bottom:28px;
+}
+.quiz-dot {
+  width:20px; height:6px; border-radius:3px;
+  background:var(--parchment-dark); transition:background .3s;
+}
+.quiz-dot.answered { background:var(--gold); }
+.quiz-dot.correct { background:var(--forest); }
+.quiz-dot.wrong { background:var(--rust); }
+
+.quiz-card {
+  background:#fff9ee; border-radius:10px;
+  border:1px solid var(--parchment-dark);
+  padding:36px; box-shadow:0 4px 20px var(--shadow);
+}
+.quiz-num {
+  font-size:0.85rem; color:var(--sepia); font-weight:600;
+  text-transform:uppercase; letter-spacing:1px; margin-bottom:10px;
+}
+.quiz-q {
+  font-family:'Playfair Display',serif;
+  font-size:1.3rem; margin-bottom:24px; line-height:1.5;
+  color:var(--ink);
+}
+.quiz-options { display:flex; flex-direction:column; gap:12px; }
+.quiz-opt {
+  background:#fff; border:2px solid var(--parchment-dark);
+  border-radius:6px; padding:14px 18px;
+  font-family:'Crimson Pro',serif; font-size:1.05rem;
+  cursor:pointer; text-align:left;
+  transition:all .2s; color:var(--ink);
+}
+.quiz-opt:hover:not(:disabled) {
+  border-color:var(--gold); background:#fff9ee;
+}
+.quiz-opt.correct { background:#e8f5e9; border-color:#4caf50; color:#1b5e20; }
+.quiz-opt.wrong { background:#fdecea; border-color:#e53935; color:#b71c1c; }
+.quiz-opt:disabled { cursor:default; }
+
+.quiz-feedback {
+  margin-top:20px; padding:14px 18px; border-radius:6px;
+  font-size:1rem; line-height:1.6; display:none;
+}
+.quiz-feedback.show { display:block; }
+.quiz-feedback.ok { background:#e8f5e9; color:#1b5e20; border:1px solid #a5d6a7; }
+.quiz-feedback.ko { background:#fdecea; color:#b71c1c; border:1px solid #ef9a9a; }
+
+.quiz-nav { display:flex; gap:14px; margin-top:24px; justify-content:space-between; }
+.quiz-btn {
+  font-family:'Crimson Pro',serif; font-size:1rem; font-weight:600;
+  padding:12px 28px; border:2px solid var(--ink);
+  border-radius:4px; cursor:pointer;
+  background:var(--ink); color:var(--parchment);
+  transition:all .25s; letter-spacing:0.5px;
+}
+.quiz-btn:hover { background:var(--gold); border-color:var(--gold); color:var(--ink); }
+.quiz-btn:disabled { opacity:.3; cursor:not-allowed; }
+.quiz-btn.secondary { background:transparent; color:var(--ink); }
+.quiz-btn.secondary:hover { background:var(--parchment-dark); }
+
+.quiz-score {
+  text-align:center; padding:40px; display:none;
+}
+.quiz-score h2 {
+  font-family:'Playfair Display',serif; font-size:2.5rem;
+  color:var(--gold); margin-bottom:16px;
+}
+.quiz-score .score-num {
+  font-size:4rem; font-weight:900; color:var(--rust);
+  font-family:'Playfair Display',serif;
+}
+.quiz-score p { font-size:1.1rem; margin-top:12px; color:var(--sepia); }
+
+/* Animations */
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+@keyframes slideUp { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+
+/* Scrollbar */
+::-webkit-scrollbar { width:8px; }
+::-webkit-scrollbar-track { background:var(--parchment-dark); }
+::-webkit-scrollbar-thumb { background:var(--sepia); border-radius:4px; }
+
+/* Footer */
+footer {
+  background:var(--ink); color:var(--mist);
+  text-align:center; padding:28px;
+  font-size:0.88rem; border-top:2px solid var(--gold);
+}
+footer span { color:var(--gold); }
+
+/* Highlight */
+.highlight {
+  background: linear-gradient(to right, transparent 0%, #fff4d0 20%, #fff4d0 80%, transparent 100%);
+  padding: 0 4px; border-radius: 3px;
+}
+
+.timeline {
+  position:relative; padding-left:32px;
+}
+.timeline::before {
+  content:''; position:absolute; left:10px; top:0; bottom:0;
+  width:2px; background:var(--gold); opacity:.5;
+}
+.timeline-item {
+  position:relative; margin-bottom:28px; padding:20px;
+  background:#fff9ee; border-radius:6px;
+  border:1px solid var(--parchment-dark);
+}
+.timeline-item::before {
+  content:''; position:absolute; left:-26px; top:24px;
+  width:12px; height:12px; border-radius:50%;
+  background:var(--gold); border:2px solid var(--parchment);
+}
+.timeline-year {
+  font-family:'Playfair Display',serif; font-size:1rem;
+  color:var(--gold); font-style:italic; margin-bottom:6px;
+}
+</style></head><body><!-- LANGUAGE BAR --><div id="lang-bar"><button class="lang-btn active" onclick="setLang('it')">🇮🇹 IT</button><button class="lang-btn" onclick="setLang('en')">🇬🇧 EN</button><button class="lang-btn" onclick="setLang('fr')">🇫🇷 FR</button><button class="lang-btn" onclick="setLang('de')">🇩🇪 DE</button></div><!-- HERO --><div id="hero"><h1 data-it="Il <span>Preromanticismo</span><br>in Europa" data-en="<span>Pre-Romanticism</span><br>in Europe" data-fr="Le <span>Préromantisme</span><br>en Europe" data-de="Die <span>Vorromantik</span><br>in Europa">Il <span>Preromanticismo</span><br>in Europa</h1><div class="hero-divider"></div><p class="subtitle" data-it="Tra ragione e sentimento  XVIII secolo" data-en="Between Reason and Feeling  18th Century" data-fr="Entre raison et sentiment  XVIIIe siècle" data-de="Zwischen Vernunft und Gefühl  18. Jahrhundert">Tra ragione e sentimento  XVIII secolo</p></div><!-- NAV --><nav id="main-nav"><button class="nav-btn active" onclick="showSection('caratteri')" data-it="Caratteri Generali" data-en="General Features" data-fr="Caractères Généraux" data-de="Allgemeine Merkmale">Caratteri Generali</button><button class="nav-btn" onclick="showSection('geografia')" data-it="Geografia" data-en="Geography" data-fr="Géographie" data-de="Geographie">Geografia</button><button class="nav-btn" onclick="showSection('temi')" data-it="Temi Chiave" data-en="Key Themes" data-fr="Thèmes Clés" data-de="Schlüsselthemen">Temi Chiave</button><button class="nav-btn" onclick="showSection('opere')" data-it="Opere" data-en="Works" data-fr="Œuvres" data-de="Werke">Opere</button><button class="nav-btn" onclick="showSection('italia')" data-it="Italia" data-en="Italy" data-fr="Italie" data-de="Italien">Italia</button><button class="nav-btn" onclick="showSection('neoclassicismo')" data-it="vs Neoclassicismo" data-en="vs Neoclassicism" data-fr="vs Néoclassicisme" data-de="vs Neoklassizismus">vs Neoclassicismo</button><button class="nav-btn" onclick="showSection('arte')" data-it="Arte" data-en="Art" data-fr="Art" data-de="Kunst">Arte</button><button class="nav-btn" onclick="showSection('glossario')" data-it="Glossario" data-en="Glossary" data-fr="Glossaire" data-de="Glossar">Glossario</button><button class="nav-btn" onclick="showSection('quiz')" data-it="Quiz" data-en="Quiz" data-fr="Quiz" data-de="Quiz">Quiz</button></nav><!-- 
+     SEZIONE 1 — CARATTERI GENERALI
+      --><section id="caratteri" class="section active"><div class="content-wrapper"><div class="section-header"><h2 data-it="Caratteri Generali" data-en="General Features" data-fr="Caractères Généraux" data-de="Allgemeine Merkmale">Caratteri Generali</h2><p data-it="Il movimento che aprì la strada al Romanticismo" data-en="The movement that paved the way for Romanticism" data-fr="Le mouvement qui a ouvert la voie au Romantisme" data-de="Die Bewegung, die den Weg zur Romantik ebnete">Il movimento che aprì la strada al Romanticismo</p></div><div class="prose"><p data-it="Il <strong>preromanticismo</strong> è un movimento culturale e letterario che si sviluppa nella seconda metà del XVIII secolo (circa 1740–1800) come reazione all'eccessivo razionalismo illuministico. Pur non costituendo una scuola unitaria, il preromanticismo anticipa molti dei temi che fioriranno nel Romanticismo ottocentesco: il primato del sentimento, il culto della natura, l'interesse per il Medioevo e il folklore, la malinconia, il tenebroso, il sublime." data-en="<strong>Pre-Romanticism</strong> is a cultural and literary movement that developed in the second half of the 18th century (c. 1740–1800) as a reaction against excessive Enlightenment rationalism. Though not a unified school, it anticipates many themes of 19th-century Romanticism: the primacy of feeling, the cult of nature, interest in the Middle Ages and folklore, melancholy, the dark, the sublime." data-fr="Le <strong>préromantisme</strong> est un mouvement culturel et littéraire qui se développe dans la seconde moitié du XVIIIe siècle (c. 1740–1800) comme réaction contre le rationalisme excessif des Lumières. Sans constituer une école unifiée, il anticipe de nombreux thèmes du romantisme du XIXe siècle: la primauté du sentiment, le culte de la nature, l'intérêt pour le Moyen Âge et le folklore, la mélancolie, le sombre, le sublime." data-de="Die <strong>Vorromantik</strong> ist eine kulturelle und literarische Bewegung, die in der zweiten Hälfte des 18. Jahrhunderts (ca. 1740–1800) als Reaktion auf den übermäßigen Rationalismus der Aufklärung entstand. Obwohl keine einheitliche Schule, nimmt sie viele Themen der Romantik des 19. Jahrhunderts vorweg: die Vorrangstellung des Gefühls, den Kult der Natur, das Interesse am Mittelalter und Folklore, Melancholie, das Düstere, das Erhabene.">Il <strong>preromanticismo</strong> è un movimento culturale e letterario che si sviluppa nella seconda metà del XVIII secolo (circa 1740–1800) come reazione all'eccessivo razionalismo illuministico.</p></div><div class="card-grid"><div class="card"><h3 data-it="Primato del Sentimento" data-en="Primacy of Feeling" data-fr="Primauté du Sentiment" data-de="Vorrang des Gefühls">Primato del Sentimento</h3><p data-it="La ragione cede il posto all'emozione: pianto, passione, malinconia diventano valori positivi e poeticamente fecondi." data-en="Reason gives way to emotion: weeping, passion, melancholy become positive and poetically fertile values." data-fr="La raison cède la place à l'émotion: les larmes, la passion, la mélancolie deviennent des valeurs positives et poétiquement fécondes." data-de="Die Vernunft weicht dem Gefühl: Tränen, Leidenschaft, Melancholie werden zu positiven und dichterisch fruchtbaren Werten.">La ragione cede il posto all'emozione: pianto, passione, malinconia diventano valori positivi e poeticamente fecondi.</p></div><div class="card"><h3 data-it="Culto della Natura" data-en="Cult of Nature" data-fr="Culte de la Nature" data-de="Kult der Natur">Culto della Natura</h3><p data-it="La natura non è solo sfondo: è specchio dell'anima umana. Tempeste, rovine, foreste oscure rispecchiano il tumulto interiore." data-en="Nature is not merely backdrop: it mirrors the human soul. Storms, ruins, dark forests reflect inner turmoil." data-fr="La nature n'est pas seulement un décor: elle reflète l'âme humaine. Tempêtes, ruines, forêts sombres reflètent le tumulte intérieur." data-de="Die Natur ist nicht nur Hintergrund: Sie spiegelt die menschliche Seele. Stürme, Ruinen, dunkle Wälder spiegeln innere Aufruhr.">La natura non è solo sfondo: è specchio dell'anima umana. Tempeste, rovine, foreste oscure rispecchiano il tumulto interiore.</p></div><div class="card"><h3 data-it="Riscoperta del Medioevo" data-en="Rediscovery of the Middle Ages" data-fr="Redécouverte du Moyen Âge" data-de="Wiederentdeckung des Mittelalters">Riscoperta del Medioevo</h3><p data-it="Contro il modello classico greco-romano si valorizzano il Medioevo, il folklore, le leggende nordiche e celtiche." data-en="Against the Greco-Roman classical model, the Middle Ages, folklore, and Nordic and Celtic legends are valued." data-fr="Contre le modèle classique gréco-romain, le Moyen Âge, le folklore et les légendes nordiques et celtiques sont valorisés." data-de="Gegen das griechisch-römische klassische Modell werden das Mittelalter, Folklore sowie nordische und keltische Legenden aufgewertet.">Contro il modello classico greco-romano si valorizzano il Medioevo, il folklore, le leggende nordiche e celtiche.</p></div><div class="card"><h3 data-it="Poesia Sepolcrale" data-en="Graveyard Poetry" data-fr="Poésie Funèbre" data-de="Friedhofspoesie">Poesia Sepolcrale</h3><p data-it="La meditazione sulla morte, sui sepolcri e sul tempo che passa diventa tema centrale della letteratura preromantica inglese." data-en="Meditation on death, tombs, and the passage of time becomes a central theme of English pre-Romantic literature." data-fr="La méditation sur la mort, les tombeaux et le passage du temps devient un thème central de la littérature préromantique anglaise." data-de="Die Meditation über Tod, Gräber und das Vergehen der Zeit wird zum zentralen Thema der englischen vorromantischen Literatur.">La meditazione sulla morte, sui sepolcri e sul tempo che passa diventa tema centrale della letteratura preromantica inglese.</p></div><div class="card"><h3 data-it="Il Sublime" data-en="The Sublime" data-fr="Le Sublime" data-de="Das Erhabene">Il Sublime</h3><p data-it="Edmund Burke teorizza il «sublime»: ciò che è smisurato, oscuro, terribile suscita nell'uomo un piacere misto a terrore." data-en="Edmund Burke theorizes the 'sublime': that which is vast, dark, terrible arouses in man a pleasure mixed with terror." data-fr="Edmund Burke théorise le «sublime»: ce qui est immense, sombre, terrible suscite chez l'homme un plaisir mêlé de terreur." data-de="Edmund Burke theorisiert das «Erhabene»: Das Unermessliche, Dunkle, Schreckliche weckt im Menschen eine mit Schrecken gemischte Lust.">Edmund Burke teorizza il «sublime»: ciò che è smisurato, oscuro, terribile suscita nell'uomo un piacere misto a terrore.</p></div><div class="card"><h3 data-it="Sturm und Drang" data-en="Sturm und Drang" data-fr="Sturm und Drang" data-de="Sturm und Drang">Sturm und Drang</h3><p data-it="In Germania, il movimento «Tempesta e Impeto» esalta il genio individuale, la ribellione contro le regole e la forza dei sentimenti." data-en="In Germany, the 'Storm and Stress' movement exalts individual genius, rebellion against rules, and the power of emotions." data-fr="En Allemagne, le mouvement «Tempête et Élan» exalte le génie individuel, la rébellion contre les règles et la force des sentiments." data-de="Die Bewegung «Sturm und Drang» in Deutschland preist das individuelle Genie, die Rebellion gegen Regeln und die Kraft der Gefühle.">In Germania, il movimento «Tempesta e Impeto» esalta il genio individuale, la ribellione contro le regole e la forza dei sentimenti.</p></div></div><div class="prose"><h3 data-it="Cronologia essenziale" data-en="Essential Timeline" data-fr="Chronologie essentielle" data-de="Wesentliche Chronologie">Cronologia essenziale</h3><div class="timeline"><div class="timeline-item"><div class="timeline-year">1742</div><p data-it="Thomas Gray compone l'<em>Elegia scritta in un cimitero di campagna</em> (pubbl. 1751), archetipo della poesia sepolcrale." data-en="Thomas Gray composes the <em>Elegy Written in a Country Churchyard</em> (publ. 1751), archetype of graveyard poetry." data-fr="Thomas Gray compose l'<em>Élégie écrite dans un cimetière de campagne</em> (publ. 1751), archétype de la poésie funèbre." data-de="Thomas Gray verfasst die <em>Elegie auf einem Dorfkirchhof</em> (veröff. 1751), Archetyp der Friedhofspoesie.">Thomas Gray compone l'<em>Elegia scritta in un cimitero di campagna</em> (pubbl. 1751).</p></div><div class="timeline-item"><div class="timeline-year">1757</div><p data-it="Edmund Burke pubblica <em>A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful</em>." data-en="Edmund Burke publishes <em>A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful</em>." data-fr="Edmund Burke publie <em>A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful</em>." data-de="Edmund Burke veröffentlicht <em>A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful</em>.">Edmund Burke pubblica <em>A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful</em>.</p></div><div class="timeline-item"><div class="timeline-year">1761</div><p data-it="Rousseau pubblica <em>Julie, ou la Nouvelle Héloïse</em>: trionfo del sentimento e della natura." data-en="Rousseau publishes <em>Julie, ou la Nouvelle Héloïse</em>: triumph of sentiment and nature." data-fr="Rousseau publie <em>Julie, ou la Nouvelle Héloïse</em>: triomphe du sentiment et de la nature." data-de="Rousseau veröffentlicht <em>Julie, ou la Nouvelle Héloïse</em>: Triumph des Gefühls und der Natur.">Rousseau pubblica <em>Julie, ou la Nouvelle Héloïse</em>: trionfo del sentimento e della natura.</p></div><div class="timeline-item"><div class="timeline-year">1765</div><p data-it="Horace Walpole pubblica <em>Il Castello di Otranto</em>, fondando il romanzo gotico." data-en="Horace Walpole publishes <em>The Castle of Otranto</em>, founding the Gothic novel." data-fr="Horace Walpole publie <em>Le Château d'Otrante</em>, fondant le roman gothique." data-de="Horace Walpole veröffentlicht <em>Das Schloss von Otranto</em> und begründet damit den Schauerroman.">Horace Walpole pubblica <em>Il Castello di Otranto</em>, fondando il romanzo gotico.</p></div><div class="timeline-item"><div class="timeline-year">1774</div><p data-it="Goethe pubblica <em>I dolori del giovane Werther</em>, manifesto del Werterismo e dello Sturm und Drang." data-en="Goethe publishes <em>The Sorrows of Young Werther</em>, manifesto of Wertherism and Sturm und Drang." data-fr="Goethe publie <em>Les Souffrances du jeune Werther</em>, manifeste du werthérisme et du Sturm und Drang." data-de="Goethe veröffentlicht <em>Die Leiden des jungen Werthers</em>, Manifest des Werterismus und Sturm und Drang.">Goethe pubblica <em>I dolori del giovane Werther</em>, manifesto del Werterismo e dello Sturm und Drang.</p></div><div class="timeline-item"><div class="timeline-year">1798</div><p data-it="Foscolo comincia a comporre le <em>Ultime lettere di Jacopo Ortis</em>. In Inghilterra, Wordsworth e Coleridge pubblicano le <em>Lyrical Ballads</em>." data-en="Foscolo begins composing <em>Last Letters of Jacopo Ortis</em>. In England, Wordsworth and Coleridge publish <em>Lyrical Ballads</em>." data-fr="Foscolo commence à composer les <em>Dernières lettres de Jacopo Ortis</em>. En Angleterre, Wordsworth et Coleridge publient les <em>Lyrical Ballads</em>." data-de="Foscolo beginnt mit der Komposition der <em>Letzten Briefe des Jacopo Ortis</em>. In England veröffentlichen Wordsworth und Coleridge die <em>Lyrical Ballads</em>.">Foscolo inizia <em>Jacopo Ortis</em>. In Inghilterra nascono le <em>Lyrical Ballads</em>.</p></div></div></div></div></section><!-- 
+     SEZIONE 2 — GEOGRAFIA
+      --><section id="geografia" class="section"><div class="content-wrapper"><div class="section-header"><h2 data-it="Geografia del Preromanticismo" data-en="Geography of Pre-Romanticism" data-fr="Géographie du Préromantisme" data-de="Geographie der Vorromantik">Geografia del Preromanticismo</h2><p data-it="Un fenomeno pan-europeo con declinazioni nazionali" data-en="A pan-European phenomenon with national declinations" data-fr="Un phénomène paneuropéen aux déclinaisons nationales" data-de="Ein gesamteuropäisches Phänomen mit nationalen Ausprägungen">Un fenomeno pan-europeo con declinazioni nazionali</p></div><div class="geo-grid"><div class="geo-card gb"><h3>Gran Bretagna</h3><p data-it="Culla del preromanticismo: la <em>graveyard poetry</em> (Gray, Young, Blair), la riscoperta ossianica di Macpherson, il romanzo gotico (Walpole, Radcliffe), Burke e il Sublime." data-en="Cradle of pre-Romanticism: graveyard poetry (Gray, Young, Blair), Macpherson's Ossianic revival, the Gothic novel (Walpole, Radcliffe), Burke and the Sublime." data-fr="Berceau du préromantisme: la poésie funèbre (Gray, Young, Blair), la renaissance ossianienne de Macpherson, le roman gothique (Walpole, Radcliffe), Burke et le Sublime." data-de="Wiege der Vorromantik: Friedhofspoesie (Gray, Young, Blair), Macphersons Ossianic Revival, der Schauerroman (Walpole, Radcliffe), Burke und das Erhabene.">Culla del preromanticismo: la <em>graveyard poetry</em> (Gray, Young, Blair), la riscoperta ossianica di Macpherson, il romanzo gotico (Walpole, Radcliffe).</p></div><div class="geo-card de"><h3>Germania</h3><p data-it="Lo <em>Sturm und Drang</em> (1767–1785): Herder, Goethe, Schiller. Il <em>Werther</em> di Goethe scatena un'epidemia di suicidi per emulazione. Klopstock esalta il germanesimo e la libertà." data-en="<em>Sturm und Drang</em> (1767–1785): Herder, Goethe, Schiller. Goethe's <em>Werther</em> triggers a wave of copycat suicides. Klopstock exalts Germanism and freedom." data-fr="<em>Sturm und Drang</em> (1767–1785): Herder, Goethe, Schiller. Le <em>Werther</em> de Goethe déclenche une épidémie de suicides par émulation. Klopstock exalte le germanisme et la liberté." data-de="<em>Sturm und Drang</em> (1767–1785): Herder, Goethe, Schiller. Goethes <em>Werther</em> löst eine Welle von Nachahmungssuiziden aus. Klopstock preist das Germanentum und die Freiheit.">Lo <em>Sturm und Drang</em>: Herder, Goethe, Schiller. Il <em>Werther</em> scatena un'epidemia di suicidi per emulazione. Klopstock esalta il germanesimo.</p></div><div class="geo-card fr"><h3>Francia</h3><p data-it="Rousseau è la figura centrale: <em>La Nouvelle Héloïse</em>, <em>Émile</em>, il <em>Contrat Social</em>. La natura come rifugio dell'anima; il «buon selvaggio». Bernardin de Saint-Pierre con <em>Paul et Virginie</em>." data-en="Rousseau is the central figure: <em>La Nouvelle Héloïse</em>, <em>Émile</em>, <em>Contrat Social</em>. Nature as a refuge for the soul; the 'noble savage'. Bernardin de Saint-Pierre with <em>Paul et Virginie</em>." data-fr="Rousseau est la figure centrale: <em>La Nouvelle Héloïse</em>, <em>Émile</em>, le <em>Contrat Social</em>. La nature comme refuge de l'âme; le «bon sauvage». Bernardin de Saint-Pierre avec <em>Paul et Virginie</em>." data-de="Rousseau ist die zentrale Figur: <em>La Nouvelle Héloïse</em>, <em>Émile</em>, <em>Contrat Social</em>. Die Natur als Refugium der Seele; der «edle Wilde». Bernardin de Saint-Pierre mit <em>Paul et Virginie</em>.">Rousseau: <em>La Nouvelle Héloïse</em>, <em>Émile</em>. La natura come rifugio dell'anima; il «buon selvaggio». Bernardin de Saint-Pierre.</p></div><div class="geo-card it"><h3>Italia</h3><p data-it="Il preromanticismo italiano ha carattere peculiare: convivenza con il Neoclassicismo. Foscolo (<em>Ortis</em>, <em>Sepolcri</em>), Parini (critica sociale), Monti (tra classicismo e sentimento), Cesarotti (<em>Ossian</em>)." data-en="Italian pre-Romanticism has a peculiar character: coexistence with Neoclassicism. Foscolo (<em>Ortis</em>, <em>Sepolcri</em>), Parini (social criticism), Monti (between classicism and sentiment), Cesarotti (<em>Ossian</em>)." data-fr="Le préromantisme italien a un caractère particulier: coexistence avec le néoclassicisme. Foscolo (<em>Ortis</em>, <em>Sepolcri</em>), Parini (critique sociale), Monti (entre classicisme et sentiment), Cesarotti (<em>Ossian</em>)." data-de="Der italienische Vorromantismus hat einen besonderen Charakter: Koexistenz mit dem Neoklassizismus. Foscolo (<em>Ortis</em>, <em>Sepolcri</em>), Parini (Gesellschaftskritik), Monti, Cesarotti (<em>Ossian</em>).">Il preromanticismo italiano convive con il Neoclassicismo. Foscolo, Parini, Monti, Cesarotti.</p></div><div class="geo-card de2"><h3>Scozia &amp; Scandinavia</h3><p data-it="James Macpherson pubblica i falsi canti di Ossian (1760–63), alimentando il mito del bardo celtico. In Scandinavia, il preromanticismo si intreccia con il nazionalismo e le saghe norrene." data-en="James Macpherson publishes the forged poems of Ossian (1760–63), fueling the myth of the Celtic bard. In Scandinavia, pre-Romanticism intertwines with nationalism and Norse sagas." data-fr="James Macpherson publie les faux poèmes d'Ossian (1760–63), alimentant le mythe du barde celtique. En Scandinavie, le préromantisme s'entremêle avec le nationalisme et les sagas nordiques." data-de="James Macpherson veröffentlicht die gefälschten Ossian-Gedichte (1760–63) und nährt den Mythos des keltischen Barden. In Skandinavien verbindet sich die Vorromantik mit Nationalismus und Sagas.">Macpherson e i falsi canti di Ossian (1760–63). In Scandinavia si intrecciano nazionalismo e saghe norrene.</p></div></div></div></section><!-- 
+     SEZIONE 3 — TEMI CHIAVE
+      --><section id="temi" class="section"><div class="content-wrapper"><div class="section-header"><h2 data-it="Temi Chiave" data-en="Key Themes" data-fr="Thèmes Clés" data-de="Schlüsselthemen">Temi Chiave</h2><p data-it="Con focus sulla contrapposizione tra Ragione e Sentimento" data-en="With focus on the contrast between Reason and Feeling" data-fr="Avec focus sur l'opposition entre Raison et Sentiment" data-de="Mit Fokus auf den Gegensatz zwischen Vernunft und Gefühl">Con focus sulla contrapposizione tra Ragione e Sentimento</p></div><!-- Ragione vs Sentimento --><div class="two-col" style="margin-bottom:40px"><div class="contrast-box reason"><h3><span data-it="La Ragione Illuminista" data-en="Enlightenment Reason" data-fr="La Raison des Lumières" data-de="Die Aufklärungsvernunft">La Ragione Illuminista</span></h3><ul style="list-style:none;padding:0"><li style="padding:8px 0;border-bottom:1px solid #dee6ee" data-it=" Metodo scientifico e osservazione" data-en=" Scientific method and observation" data-fr=" Méthode scientifique et observation" data-de=" Wissenschaftliche Methode und Beobachtung"> Metodo scientifico e osservazione</li><li style="padding:8px 0;border-bottom:1px solid #dee6ee" data-it=" Universalità delle leggi" data-en=" Universality of laws" data-fr=" Universalité des lois" data-de=" Universalität der Gesetze"> Universalità delle leggi</li><li style="padding:8px 0;border-bottom:1px solid #dee6ee" data-it=" Modelli classici greco-romani" data-en=" Greco-Roman classical models" data-fr=" Modèles classiques gréco-romains" data-de=" Griechisch-römische Klassik"> Modelli classici greco-romani</li><li style="padding:8px 0;border-bottom:1px solid #dee6ee" data-it=" Geometria, ordine, misura" data-en=" Geometry, order, measure" data-fr=" Géométrie, ordre, mesure" data-de=" Geometrie, Ordnung, Maß"> Geometria, ordine, misura</li><li style="padding:8px 0" data-it=" Progresso e ottimismo" data-en=" Progress and optimism" data-fr=" Progrès et optimisme" data-de=" Fortschritt und Optimismus"> Progresso e ottimismo</li></ul></div><div class="contrast-box sentiment"><h3><span data-it="Il Sentimento Preromantico" data-en="Pre-Romantic Feeling" data-fr="Le Sentiment Préromantique" data-de="Das vorromantische Gefühl">Il Sentimento Preromantico</span></h3><ul style="list-style:none;padding:0"><li style="padding:8px 0;border-bottom:1px solid #e8d0d0" data-it=" Emozione e intuizione" data-en=" Emotion and intuition" data-fr=" Émotion et intuition" data-de=" Emotion und Intuition"> Emozione e intuizione</li><li style="padding:8px 0;border-bottom:1px solid #e8d0d0" data-it=" Unicità dell'individuo" data-en=" Uniqueness of the individual" data-fr=" Unicité de l'individu" data-de=" Einzigartigkeit des Individuums"> Unicità dell'individuo</li><li style="padding:8px 0;border-bottom:1px solid #e8d0d0" data-it=" Folklore medievale e nordico" data-en=" Medieval and Nordic folklore" data-fr=" Folklore médiéval et nordique" data-de=" Mittelalterliche und nordische Folklore"> Folklore medievale e nordico</li><li style="padding:8px 0;border-bottom:1px solid #e8d0d0" data-it=" Natura sublime e incontrollabile" data-en=" Sublime and uncontrollable nature" data-fr=" Nature sublime et incontrôlable" data-de=" Erhabene und unkontrollierbare Natur"> Natura sublime e incontrollabile</li><li style="padding:8px 0" data-it=" Malinconia, morte, notturno" data-en=" Melancholy, death, nocturnal" data-fr=" Mélancolie, mort, nocturne" data-de=" Melancholie, Tod, Nächtliches"> Malinconia, morte, notturno</li></ul></div></div><div class="prose"><blockquote><span data-it='"La natura non tradisce mai il cuore che la ama."' data-en='"Nature never did betray the heart that loved her."' data-fr='"La nature ne trahit jamais le cœur qui l'aime."' data-de='"Die Natur verrät nie das Herz, das sie liebt."'>"La natura non tradisce mai il cuore che la ama."</span><cite>William Wordsworth, <em>Tintern Abbey</em> (1798)</cite></blockquote><h3 data-it="I Temi Fondamentali" data-en="Fundamental Themes" data-fr="Thèmes Fondamentaux" data-de="Grundlegende Themen">I Temi Fondamentali</h3></div><div class="card-grid"><div class="card"><h3 data-it="Il Notturno e il Tenebroso" data-en="The Nocturnal and the Dark" data-fr="Le Nocturne et le Ténébreux" data-de="Das Nächtliche und das Düstere">Il Notturno e il Tenebroso</h3><p data-it="La notte, i cimiteri, le rovine, i castelli abbandonati: luoghi dove l'irrazionale irrompe nella quotidianità." data-en="Night, cemeteries, ruins, abandoned castles: places where the irrational breaks into the everyday." data-fr="La nuit, les cimetières, les ruines, les châteaux abandonnés: lieux où l'irrationnel surgit dans le quotidien." data-de="Nacht, Friedhöfe, Ruinen, verlassene Schlösser: Orte, wo das Irrationale in den Alltag einbricht.">La notte, i cimiteri, le rovine, i castelli abbandonati: luoghi dove l'irrazionale irrompe nella quotidianità.</p></div><div class="card"><h3 data-it="Il Genio Indomabile" data-en="The Untameable Genius" data-fr="Le Génie Indomptable" data-de="Das unzähmbare Genie">Il Genio Indomabile</h3><p data-it="L'artista come essere superiore, ribelle alle convenzioni sociali, mosso da forze oscure e creative che la ragione non può contenere." data-en="The artist as a superior being, rebellious against social conventions, driven by dark creative forces that reason cannot contain." data-fr="L'artiste comme être supérieur, rebelle aux conventions sociales, mû par des forces obscures et créatives que la raison ne peut contenir." data-de="Der Künstler als überlegenes Wesen, rebellisch gegen gesellschaftliche Konventionen, angetrieben von dunklen kreativen Kräften, die die Vernunft nicht bändigen kann.">L'artista come essere superiore, ribelle, mosso da forze oscure che la ragione non può contenere.</p></div><div class="card"><h3 data-it="Malinconia e Weltschmerz" data-en="Melancholy and Weltschmerz" data-fr="Mélancolie et Weltschmerz" data-de="Melancholie und Weltschmerz">Malinconia e Weltschmerz</h3><p data-it="Il «dolore del mondo» (Weltschmerz): l'individuo sente un abisso tra le proprie aspirazioni ideali e la realtà meschina e deludente." data-en="'World-pain' (Weltschmerz): the individual feels an abyss between their ideal aspirations and the petty, disappointing reality." data-fr="La «douleur du monde» (Weltschmerz): l'individu ressent un abîme entre ses aspirations idéales et la réalité mesquine et décevante." data-de="Der «Weltschmerz»: Das Individuum fühlt einen Abgrund zwischen seinen idealen Bestrebungen und der enttäuschenden Realität.">Il «dolore del mondo» (Weltschmerz): abisso tra le aspirazioni ideali e la realtà deludente.</p></div><div class="card"><h3 data-it="Il Buon Selvaggio" data-en="The Noble Savage" data-fr="Le Bon Sauvage" data-de="Der edle Wilde">Il Buon Selvaggio</h3><p data-it="Rousseau teorizza che l'uomo nello stato di natura è buono; è la civiltà a corrompere. Il primitivo diventa modello di autenticità." data-en="Rousseau theorizes that man in the state of nature is good; it is civilization that corrupts. The primitive becomes a model of authenticity." data-fr="Rousseau théorise que l'homme à l'état de nature est bon; c'est la civilisation qui corrompt. Le primitif devient un modèle d'authenticité." data-de="Rousseau theorisiert, dass der Mensch im Naturzustand gut ist; die Zivilisation korrumpiert ihn. Der Primitive wird zum Modell der Authentizität.">Rousseau: l'uomo nello stato di natura è buono; è la civiltà a corrompere. Il primitivo come modello di autenticità.</p></div><div class="card"><h3 data-it="Il Fascino delle Rovine" data-en="The Fascination of Ruins" data-fr="Le Charme des Ruines" data-de="Der Reiz der Ruinen">Il Fascino delle Rovine</h3><p data-it="Le rovine evocano il passato perduto, la vanità delle ambizioni umane, il potere del tempo. Diventano simbolo visivo del preromanticismo." data-en="Ruins evoke the lost past, the vanity of human ambitions, the power of time. They become the visual symbol of pre-Romanticism." data-fr="Les ruines évoquent le passé perdu, la vanité des ambitions humaines, le pouvoir du temps. Elles deviennent le symbole visuel du préromantisme." data-de="Ruinen beschwören die verlorene Vergangenheit, die Eitelkeit menschlicher Ambitionen, die Macht der Zeit. Sie werden zum visuellen Symbol der Vorromantik.">Le rovine evocano il passato perduto, la vanità delle ambizioni umane, la forza del tempo.</p></div><div class="card"><h3 data-it="Il Mito Ossianico" data-en="The Ossianic Myth" data-fr="Le Mythe Ossianique" data-de="Der Ossianschen Mythos">Il Mito Ossianico</h3><p data-it="Macpherson inventa i poemi di Ossian, bardo scozzese del III secolo. Nonostante la falsità, il ciclo ossianico diffonde per tutta Europa il gusto per il nordico e il primitivo." data-en="Macpherson invents the poems of Ossian, a 3rd-century Scottish bard. Despite being a forgery, the Ossianic cycle spreads the taste for the Nordic and primitive throughout Europe." data-fr="Macpherson invente les poèmes d'Ossian, barde écossais du IIIe siècle. Malgré leur fausseté, le cycle ossianique répand dans toute l'Europe le goût pour le nordique et le primitif." data-de="Macpherson erfindet die Gedichte von Ossian, einem schottischen Barden des 3. Jahrhunderts. Trotz ihrer Fälschung verbreitet der ossianschen Zyklus den Geschmack für das Nordische und Primitive in ganz Europa.">Macpherson inventa i poemi di Ossian. Il ciclo ossianico diffonde per tutta Europa il gusto per il nordico e il primitivo.</p></div></div></div></section><!-- 
+     SEZIONE 4 — OPERE
+      --><section id="opere" class="section"><div class="content-wrapper"><div class="section-header"><h2 data-it="Opere Rappresentative" data-en="Representative Works" data-fr="Œuvres Représentatives" data-de="Repräsentative Werke">Opere Rappresentative</h2><p data-it="I testi fondamentali del movimento preromantico europeo" data-en="The fundamental texts of the European pre-Romantic movement" data-fr="Les textes fondamentaux du mouvement préromantique européen" data-de="Die grundlegenden Texte der europäischen vorromantischen Bewegung">I testi fondamentali del movimento preromantico europeo</p></div><div class="work-item"><div class="work-year">1742</div><div class="work-info"><div class="author"> Edward Young</div><h3 data-it="Le Notti (Night Thoughts)" data-en="Night Thoughts" data-fr="Les Nuits (Night Thoughts)" data-de="Nachtgedanken (Night Thoughts)">Le Notti (Night Thoughts)</h3><p data-it="Poema meditativo sulla morte, sul lutto e sull'immortalità dell'anima. Scritto dopo la perdita della moglie e della figliastra, è l'opera archetipica della poesia sepolcrale inglese e influenzò profondamente tutta l'Europa." data-en="Meditative poem on death, grief, and the immortality of the soul. Written after the loss of his wife and stepdaughter, it is the archetypal work of English graveyard poetry and profoundly influenced all of Europe." data-fr="Poème méditatif sur la mort, le deuil et l'immortalité de l'âme. Écrit après la perte de sa femme et de sa belle-fille, c'est l'œuvre archétypique de la poésie funèbre anglaise." data-de="Meditatives Gedicht über Tod, Trauer und die Unsterblichkeit der Seele. Nach dem Tod seiner Frau und Stieftochter verfasst, ist es das archetypische Werk der englischen Friedhofspoesie.">Poema meditativo sulla morte, sul lutto e sull'immortalità dell'anima. Archetipo della poesia sepolcrale inglese.</p><div style="margin-top:8px"><span class="tag">Poesia sepolcrale</span><span class="tag">Morte</span><span class="tag">Anima</span></div></div></div><div class="work-item"><div class="work-year">1751</div><div class="work-info"><div class="author"> Thomas Gray</div><h3 data-it="Elegia scritta in un cimitero di campagna" data-en="Elegy Written in a Country Churchyard" data-fr="Élégie écrite dans un cimetière de campagne" data-de="Elegie auf einem Dorfkirchhof">Elegia scritta in un cimitero di campagna</h3><p data-it="Capolavoro della malinconia preromantica. La meditazione sulle tombe degli umili offre una riflessione sulla condizione umana e sull'uguale destino che accomuna grandi e piccoli." data-en="Masterpiece of pre-Romantic melancholy. Meditation on the graves of the humble offers a reflection on the human condition and the equal fate shared by great and small alike." data-fr="Chef-d'œuvre de la mélancolie préromantique. La méditation sur les tombes des humbles offre une réflexion sur la condition humaine." data-de="Meisterwerk der vorromantischen Melancholie. Meditation über die Gräber der Einfachen bietet eine Reflexion über das menschliche Dasein.">Capolavoro della malinconia preromantica. Meditazione sulle tombe degli umili e sulla condizione umana.</p><div style="margin-top:8px"><span class="tag">Elegia</span><span class="tag">Malinconia</span><span class="tag">Morte</span></div></div></div><div class="work-item"><div class="work-year">1757</div><div class="work-info"><div class="author"> Edmund Burke</div><h3 data-it="Ricerca filosofica sul Sublime e il Bello" data-en="A Philosophical Enquiry into the Sublime and Beautiful" data-fr="Recherche philosophique sur le Sublime et le Beau" data-de="Philosophische Untersuchung über das Erhabene und das Schöne">Ricerca filosofica sul Sublime e il Bello</h3><p data-it="Trattato fondamentale che distingue il Bello (piacere, armonia, proporzione) dal Sublime (terrore, vastità, oscurità). La categoria del Sublime diventerà uno dei concetti estetici più influenti dell'era preromantica e romantica." data-en="Foundational treatise distinguishing Beauty (pleasure, harmony, proportion) from the Sublime (terror, vastness, darkness). The category of the Sublime becomes one of the most influential aesthetic concepts of the pre-Romantic and Romantic era." data-fr="Traité fondamental qui distingue le Beau (plaisir, harmonie, proportion) du Sublime (terreur, vastitude, obscurité)." data-de="Grundlegendes Traktat, das das Schöne (Vergnügen, Harmonie, Proportion) vom Erhabenen (Terror, Weite, Dunkelheit) unterscheidet.">Trattato fondamentale che distingue il Bello dal Sublime. Concetto che influenzerà tutta l'estetica romantica.</p><div style="margin-top:8px"><span class="tag">Filosofia estetica</span><span class="tag">Sublime</span><span class="tag">Bello</span></div></div></div><div class="work-item"><div class="work-year">1761</div><div class="work-info"><div class="author"> Jean-Jacques Rousseau</div><h3>Julie, ou la Nouvelle Héloïse</h3><p data-it="Romanzo epistolare che racconta l'amore impossibile tra Julie e il suo precettore Saint-Preux. La natura svizzera diventa protagonista come specchio dei sentimenti. Opera fondamentale per la diffusione del sentimentalismo in Europa." data-en="Epistolary novel recounting the impossible love between Julie and her tutor Saint-Preux. The Swiss landscape becomes a protagonist as a mirror of feelings. Fundamental work for spreading sentimentalism across Europe." data-fr="Roman épistolaire racontant l'amour impossible entre Julie et son précepteur Saint-Preux. Le paysage suisse devient protagoniste comme miroir des sentiments." data-de="Briefroman, der die unmögliche Liebe zwischen Julie und ihrem Hauslehrer Saint-Preux erzählt. Die Schweizer Natur wird zum Spiegel der Gefühle.">Romanzo epistolare: amore impossibile, natura svizzera come specchio dei sentimenti. Fondamentale per il sentimentalismo europeo.</p><div style="margin-top:8px"><span class="tag">Romanzo epistolare</span><span class="tag">Sentimentalismo</span><span class="tag">Natura</span></div></div></div><div class="work-item"><div class="work-year">1762</div><div class="work-info"><div class="author"> James Macpherson</div><h3 data-it="I Canti di Ossian" data-en="The Poems of Ossian" data-fr="Les Poèmes d'Ossian" data-de="Die Gedichte Ossians">I Canti di Ossian</h3><p data-it="Raccolta di presunte traduzioni di un bardo scozzese del III sec. d.C. In realtà ampiamente inventati da Macpherson. Diffusissimi in Europa, influenzarono Goethe, Foscolo, Cesarotti e Napoleone stesso." data-en="Collection of supposedly translated poems from a 3rd-century Scottish bard, in reality largely invented by Macpherson. Hugely popular across Europe, influencing Goethe, Foscolo, Cesarotti, and Napoleon himself." data-fr="Collection de prétendues traductions d'un barde écossais du IIIe siècle, en réalité largement inventées par Macpherson. Très populaires en Europe, elles influencèrent Goethe, Foscolo, Cesarotti et Napoléon lui-même." data-de="Sammlung angeblicher Übersetzungen eines schottischen Barden des 3. Jahrhunderts, in Wirklichkeit größtenteils von Macpherson erfunden. In ganz Europa einflussreich.">Presunte traduzioni di un bardo celtico, ampiamente inventati da Macpherson. Influenzarono Goethe, Foscolo e Napoleone.</p><div style="margin-top:8px"><span class="tag">Bardo celtico</span><span class="tag">Nordico</span><span class="tag">Falso letterario</span></div></div></div><div class="work-item"><div class="work-year">1765</div><div class="work-info"><div class="author"> Horace Walpole</div><h3 data-it="Il Castello di Otranto" data-en="The Castle of Otranto" data-fr="Le Château d'Otrante" data-de="Das Schloss von Otranto">Il Castello di Otranto</h3><p data-it="Primo romanzo gotico della storia. Ambientato in un castello medievale pieno di misteri, spiriti e passioni oscure. Inaugura un genere che avrà enorme fortuna fino all'Ottocento e oltre." data-en="First Gothic novel in history. Set in a medieval castle full of mysteries, spirits, and dark passions. It inaugurates a genre that will have enormous success through the 19th century and beyond." data-fr="Premier roman gothique de l'histoire. Situé dans un château médiéval plein de mystères, d'esprits et de passions sombres. Il inaugure un genre qui connaîtra un énorme succès." data-de="Erster Schauerroman der Geschichte. In einem mittelalterlichen Schloss voller Mysterien, Geister und dunkler Leidenschaften angesiedelt.">Primo romanzo gotico della storia. Inaugura il genere che avrà enorme fortuna fino all'Ottocento e oltre.</p><div style="margin-top:8px"><span class="tag">Romanzo gotico</span><span class="tag">Medioevo</span><span class="tag">Mistero</span></div></div></div><div class="work-item"><div class="work-year">1774</div><div class="work-info"><div class="author"> Johann Wolfgang von Goethe</div><h3 data-it="I dolori del giovane Werther" data-en="The Sorrows of Young Werther" data-fr="Les Souffrances du jeune Werther" data-de="Die Leiden des jungen Werthers">I dolori del giovane Werther</h3><p data-it="Romanzo epistolare che racconta la passione impossibile di Werther per Lotte. Il protagonista incarna la figura dell'eroe preromantico: sensibilissimo, ribelle, condannato dall'incompatibilità tra ideale e reale. Il romanzo scatena un'epidemia di suicidi per emulazione («effetto Werther»)." data-en="Epistolary novel recounting Werther's impossible passion for Lotte. The protagonist embodies the pre-Romantic hero: extremely sensitive, rebellious, condemned by the incompatibility between ideal and reality. The novel triggers a wave of copycat suicides ('Werther effect')." data-fr="Roman épistolaire racontant la passion impossible de Werther pour Lotte. Le protagoniste incarne le héros préromantique: très sensible, rebelle, condamné par l'incompatibilité entre l'idéal et le réel." data-de="Briefroman über Werthers unmögliche Leidenschaft für Lotte. Der Protagonist verkörpert den vorromantischen Helden: überaus sensibel, rebellisch, verdammt durch die Unvereinbarkeit von Ideal und Wirklichkeit.">Romanzo epistolare: passione impossibile, eroe ipersensibile e ribelle. Scatena l'«effetto Werther»: suicidi per emulazione in tutta Europa.</p><div style="margin-top:8px"><span class="tag">Sturm und Drang</span><span class="tag">Epistolare</span><span class="tag">Werterismo</span></div></div></div><div class="work-item"><div class="work-year">1807</div><div class="work-info"><div class="author"> Ugo Foscolo</div><h3 data-it="Dei Sepolcri" data-en="On Sepulchres" data-fr="Des Sépulcres" data-de="Von den Gräbern">Dei Sepolcri</h3><p data-it="Carme in endecasillabi sciolti: risposta alla legge napoleonica di Saint-Cloud che proibiva le sepolture nelle chiese. Foscolo canta la funzione civile e poetica delle tombe come luogo di memoria e immortalità. Sintesi magistrale tra classicismo e sensibilità preromantica." data-en="Poem in blank hendecasyllables: response to the Napoleonic Saint-Cloud decree forbidding burials in churches. Foscolo sings the civic and poetic function of tombs as places of memory and immortality. Masterful synthesis of classicism and pre-Romantic sensibility." data-fr="Poème en hendécasyllabes libres: réponse à la loi napoléonienne de Saint-Cloud interdisant les sépultures dans les églises. Foscolo chante la fonction civile et poétique des tombes comme lieu de mémoire et d'immortalité." data-de="Gedicht in freien Elfsilblern: Antwort auf das Napoleonische Saint-Cloud-Dekret, das Bestattungen in Kirchen verbot. Foscolo besingt die zivile und poetische Funktion der Gräber als Gedächtnisorte.">Carme sulla funzione civile e poetica delle tombe. Magistrale sintesi tra classicismo e sensibilità preromantica.</p><div style="margin-top:8px"><span class="tag">Poesia civile</span><span class="tag">Sepolcri</span><span class="tag">Memoria</span></div></div></div></div></section><!-- 
+     SEZIONE 5 — ITALIA
+      --><section id="italia" class="section"><div class="content-wrapper"><div class="section-header"><h2 data-it="Il Preromanticismo in Italia" data-en="Pre-Romanticism in Italy" data-fr="Le Préromantisme en Italie" data-de="Die Vorromantik in Italien">Il Preromanticismo in Italia</h2><p data-it="Un caso peculiare: sentimentalismo e classicismo a confronto" data-en="A peculiar case: sentimentalism and classicism face to face" data-fr="Un cas particulier: sentimentalisme et classicisme en confrontation" data-de="Ein besonderer Fall: Sentimentalismus und Klassizismus im Vergleich">Un caso peculiare: sentimentalismo e classicismo a confronto</p></div><div class="prose"><p data-it="In Italia il preromanticismo non produce un movimento organico, ma si manifesta come tendenza diffusa che si intreccia con il Neoclassicismo imperante. La specificità italiana consiste nella <span class='highlight'>coesistenza di forme classiche e contenuti preromantici</span>: si usano i metri e le forme della tradizione classica per esprimere sentimenti, malinconie e sensibilità nuove. Fondamentale fu la traduzione dei <em>Canti di Ossian</em> di Cesarotti (1763), che diffuse il gusto nordico nelle lettere italiane." data-en="In Italy, pre-Romanticism does not produce an organic movement, but manifests as a widespread tendency interwoven with the dominant Neoclassicism. The Italian specificity consists in the <span class='highlight'>coexistence of classical forms and pre-Romantic content</span>: classical meters and forms are used to express new feelings, melancholy, and sensibilities. Fundamental was Cesarotti's translation of Ossian's Poems (1763), which spread the Nordic taste in Italian letters." data-fr="En Italie, le préromantisme ne produit pas un mouvement organique, mais se manifeste comme une tendance diffuse entrelacée avec le néoclassicisme dominant. La spécificité italienne consiste dans la <span class='highlight'>coexistence de formes classiques et de contenus préromantiques</span>." data-de="In Italien produziert die Vorromantik keine organische Bewegung, sondern manifestiert sich als verbreitete Tendenz, die sich mit dem dominanten Neoklassizismus verflicht. Die italienische Besonderheit besteht in der <span class='highlight'>Koexistenz klassischer Formen und vorromantischer Inhalte</span>.">In Italia il preromanticismo si intreccia con il Neoclassicismo: forme classiche per esprimere sensibilità nuove.</p></div><!-- Autori --><div class="author-card" data-dates="1778–1827"><div class="role" data-it="Poeta e Romanziere" data-en="Poet and Novelist" data-fr="Poète et Romancier" data-de="Dichter und Romanautor">Poeta e Romanziere</div><h3>Ugo Foscolo</h3><p data-it="Figura centrale del preromanticismo italiano. Nato a Zante nel 1778, trascorse la vita tra impegno patriottico e dramma esistenziale. Le sue opere fondamentali sono le <em>Ultime lettere di Jacopo Ortis</em> (1802, influenzato dal Werther di Goethe), le <em>Odi</em>, i <em>Sonetti</em> (tra cui il celeberrimo <em>In morte del fratello Giovanni</em> e <em>A Zacinto</em>) e il carme <em>Dei Sepolcri</em> (1807). Nei <em>Sepolcri</em> Foscolo canta la funzione civile delle tombe, luogo di memoria e immortalità. Nell'<em>Ortis</em>, Foscolo crea un alter ego autobiografico che sceglie il suicidio di fronte all'impossibilità dell'ideale: un vero manifesto del pessimismo preromantico italiano." data-en="Central figure of Italian pre-Romanticism. Born in Zante in 1778, he spent his life between patriotic commitment and existential drama. His fundamental works are the <em>Last Letters of Jacopo Ortis</em> (1802, influenced by Goethe's Werther), the <em>Odes</em>, the <em>Sonnets</em> (including the famous <em>On the Death of his Brother Giovanni</em> and <em>To Zante</em>), and the poem <em>On Sepulchres</em> (1807)." data-fr="Figure centrale du préromantisme italien. Né à Zante en 1778, il passa sa vie entre engagement patriotique et drame existentiel. Ses œuvres fondamentales sont les <em>Dernières lettres de Jacopo Ortis</em> (1802), les <em>Odes</em>, les <em>Sonnets</em> et le poème <em>Des Sépulcres</em> (1807)." data-de="Zentrale Figur der italienischen Vorromantik. Geboren 1778 in Zante, verbrachte er sein Leben zwischen patriotischem Engagement und existentiellem Drama. Seine grundlegenden Werke sind die <em>Letzten Briefe des Jacopo Ortis</em> (1802), die <em>Oden</em>, die <em>Sonette</em> und das Gedicht <em>Von den Gräbern</em> (1807).">Figura centrale del preromanticismo italiano. Le <em>Ultime lettere di Jacopo Ortis</em> (1802), i <em>Sepolcri</em> (1807), i <em>Sonetti</em>. Nell'<em>Ortis</em> crea un alter ego che sceglie il suicidio: manifesto del pessimismo preromantico italiano.</p><div style="margin-top:12px"><span class="tag">Sonetti</span><span class="tag">Ortis</span><span class="tag">Sepolcri</span><span class="tag">Patriottismo</span><span class="tag">Pessimismo</span></div></div><div class="author-card" data-dates="1729–1799"><div class="role" data-it="Poeta" data-en="Poet" data-fr="Poète" data-de="Dichter">Poeta</div><h3>Giuseppe Parini</h3><p data-it="Figura di transizione: illuminista nell'impegno civile, preromantico nella sensibilità. Il suo poema <em>Il Giorno</em> (incompiuto) satireggia la vuota vita dell'aristocrazia milanese con un moralismo che anticipa la critica romantica alla società. Nelle <em>Odi</em>, affronta temi sociali come la vaccinazione, l'educazione, la condizione della donna, con una tensione civile nuova rispetto al puro razionalismo illuminista." data-en="A transitional figure: Enlightenment in civic commitment, pre-Romantic in sensibility. His poem <em>Il Giorno</em> (unfinished) satirizes the empty life of Milanese aristocracy with a moralism that anticipates Romantic social criticism. In his <em>Odes</em>, he addresses social topics with a new civic tension." data-fr="Figure de transition: illuministe dans l'engagement civique, préromantique dans la sensibilité. Son poème <em>Il Giorno</em> (inachevé) satirise la vie vide de l'aristocratie milanaise." data-de="Eine Übergangsfigur: aufklärerisch im bürgerlichen Engagement, vorromantisch in der Empfindsamkeit. Sein Gedicht <em>Il Giorno</em> (unvollendet) satirisiert das leere Leben des Mailänder Adels.">Figura di transizione tra Illuminismo e Preromanticismo. <em>Il Giorno</em> satireggia la vuota aristocrazia; le <em>Odi</em> affrontano temi sociali con tensione civile nuova.</p><div style="margin-top:12px"><span class="tag">Il Giorno</span><span class="tag">Odi</span><span class="tag">Satira sociale</span><span class="tag">Illuminismo</span></div></div><div class="author-card" data-dates="1754–1828"><div class="role" data-it="Poeta e Traduttore" data-en="Poet and Translator" data-fr="Poète et Traducteur" data-de="Dichter und Übersetzer">Poeta e Traduttore</div><h3>Melchiorre Cesarotti</h3><p data-it="Il suo contributo decisivo al preromanticismo italiano è la traduzione dei <em>Poemi di Ossian</em> (1763), che diventa un best-seller europeo. Cesarotti non si limita a tradurre, ma adatta il testo al gusto italiano, introducendo il senso della natura selvaggia, del passato eroico e della malinconia nordica. Il suo <em>Saggio sulla filosofia delle lingue</em> è inoltre un contributo fondamentale alla teoria letteraria." data-en="His decisive contribution to Italian pre-Romanticism is the translation of <em>Ossian's Poems</em> (1763), which becomes a European bestseller. Cesarotti doesn't merely translate, but adapts the text to Italian taste, introducing wild nature, heroic past, and Nordic melancholy." data-fr="Sa contribution décisive au préromantisme italien est la traduction des <em>Poèmes d'Ossian</em> (1763), qui devient un bestseller européen. Cesarotti adapte le texte au goût italien." data-de="Sein entscheidender Beitrag zur italienischen Vorromantik ist die Übersetzung der <em>Ossian-Gedichte</em> (1763), die zum europäischen Bestseller wird. Cesarotti passt den Text dem italienischen Geschmack an.">La sua traduzione dei <em>Poemi di Ossian</em> (1763) è il veicolo principale del gusto preromantico nordico in Italia. Adatta il testo introducendo natura selvaggia, passato eroico, malinconia nordica.</p><div style="margin-top:12px"><span class="tag">Ossian</span><span class="tag">Traduzione</span><span class="tag">Nordico</span><span class="tag">Teoria letteraria</span></div></div><div class="author-card" data-dates="1754–1828"><div class="role" data-it="Poeta" data-en="Poet" data-fr="Poète" data-de="Dichter">Poeta</div><h3>Vincenzo Monti</h3><p data-it="Poeta eclettico, oscillante tra classicismo, neoclassicismo e sentimentalismo preromantico. La sua <em>In morte di Ugo Bassville</em> (1793) coniuga forma classica e contenuto preromantico. Grande traduttore dell'<em>Iliade</em> omerica, Monti incarna le contraddizioni del suo tempo tra fedeltà alla tradizione e nuove sensibilità." data-en="Eclectic poet, oscillating between classicism, neoclassicism, and pre-Romantic sentimentalism. His <em>On the Death of Ugo Bassville</em> (1793) combines classical form with pre-Romantic content." data-fr="Poète éclectique, oscillant entre classicisme, néoclassicisme et sentimentalisme préromantique. Son <em>À la mort d'Ugo Bassville</em> (1793) conjugue forme classique et contenu préromantique." data-de="Eklektischer Dichter, schwankend zwischen Klassizismus, Neoklassizismus und vorromantischem Sentimentalismus.">Poeta eclettico tra classicismo e sentimentalismo. <em>In morte di Ugo Bassville</em>: forma classica, contenuto preromantico. Grande traduttore dell'<em>Iliade</em>.</p><div style="margin-top:12px"><span class="tag">Eclettismo</span><span class="tag">Classicismo</span><span class="tag">Sentimentalismo</span><span class="tag">Iliade</span></div></div><div class="author-card" data-dates="1749–1803"><div class="role" data-it="Drammaturgo e Poeta" data-en="Playwright and Poet" data-fr="Dramaturge et Poète" data-de="Dramatiker und Dichter">Drammaturgo e Poeta</div><h3>Vittorio Alfieri</h3><p data-it="Le sue tragedie (<em>Saul</em>, <em>Mirra</em>, <em>Filippo</em>) incarnano l'eroe titanitico, portatore di valori assoluti in conflitto con il potere tirannico. Alfieri anticipa il Romanticismo nella figura dell'eroe solitario, incompreso, condannato a scontrarsi con un destino avverso. Il suo nazionalismo intransigente anticipa il Risorgimento." data-en="His tragedies (<em>Saul</em>, <em>Mirra</em>, <em>Filippo</em>) embody the titanic hero, bearer of absolute values in conflict with tyrannical power. Alfieri anticipates Romanticism in the figure of the solitary, misunderstood hero, condemned to clash with an adverse fate." data-fr="Ses tragédies (<em>Saül</em>, <em>Myrra</em>, <em>Philippe</em>) incarnent le héros titanesque, porteur de valeurs absolues en conflit avec le pouvoir tyrannique." data-de="Seine Tragödien (<em>Saul</em>, <em>Mirra</em>, <em>Filippo</em>) verkörpern den titanischen Helden, Träger absoluter Werte im Konflikt mit der tyrannischen Macht.">Le sue tragedie (<em>Saul</em>, <em>Mirra</em>) incarnano l'eroe titanitico, solitario, incompreso. Anticipa il Romanticismo e il Risorgimento.</p><div style="margin-top:12px"><span class="tag">Tragedia</span><span class="tag">Eroe titanico</span><span class="tag">Tirannide</span><span class="tag">Risorgimento</span></div></div></div></section><!-- 
+     SEZIONE 6 — NEOCLASSICISMO
+      --><section id="neoclassicismo" class="section"><div class="content-wrapper"><div class="section-header"><h2 data-it="Preromanticismo e Neoclassicismo" data-en="Pre-Romanticism and Neoclassicism" data-fr="Préromantisme et Néoclassicisme" data-de="Vorromantik und Neoklassizismus">Preromanticismo e Neoclassicismo</h2><p data-it="Due anime del XVIII secolo: opposizione o dialogo?" data-en="Two souls of the 18th century: opposition or dialogue?" data-fr="Deux âmes du XVIIIe siècle: opposition ou dialogue?" data-de="Zwei Seelen des 18. Jahrhunderts: Opposition oder Dialog?">Due anime del XVIII secolo: opposizione o dialogo?</p></div><div class="prose"><p data-it="Il XVIII secolo è caratterizzato da una tensione produttiva tra due correnti apparentemente opposte: il <strong>Neoclassicismo</strong> e il <strong>Preromanticismo</strong>. Essi nascono quasi contemporaneamente e spesso convivono nella stessa opera e nello stesso autore. Piuttosto che opposizione, è più corretto parlare di <span class='highlight'>dialogo e tensione creativa</span>." data-en="The 18th century is characterized by a productive tension between two apparently opposing currents: <strong>Neoclassicism</strong> and <strong>Pre-Romanticism</strong>. They are born almost simultaneously and often coexist in the same work and the same author. Rather than opposition, it is more accurate to speak of a <span class='highlight'>creative dialogue and tension</span>." data-fr="Le XVIIIe siècle est caractérisé par une tension productive entre deux courants apparemment opposés: le <strong>Néoclassicisme</strong> et le <strong>Préromantisme</strong>. Ils naissent presque simultanément et coexistent souvent dans la même œuvre et le même auteur." data-de="Das 18. Jahrhundert ist durch eine produktive Spannung zwischen zwei scheinbar gegensätzlichen Strömungen gekennzeichnet: dem <strong>Neoklassizismus</strong> und der <strong>Vorromantik</strong>. Sie entstehen fast gleichzeitig und koexistieren oft im selben Werk und Autor.">Il XVIII secolo è caratterizzato dalla tensione tra Neoclassicismo e Preromanticismo. Spesso i due movimenti coesistono nello stesso autore.</p></div><table class="neo-table"><thead><tr><th data-it="Aspetto" data-en="Aspect" data-fr="Aspect" data-de="Aspekt">Aspetto</th><th data-it=" Neoclassicismo" data-en=" Neoclassicism" data-fr=" Néoclassicisme" data-de=" Neoklassizismus"> Neoclassicismo</th><th data-it=" Preromanticismo" data-en=" Pre-Romanticism" data-fr=" Préromantisme" data-de=" Vorromantik"> Preromanticismo</th></tr></thead><tbody><tr><td data-it="Modello estetico" data-en="Aesthetic model" data-fr="Modèle esthétique" data-de="Ästhetisches Modell">Modello estetico</td><td data-it="Antichità greco-romana, proporzione, armonia" data-en="Greco-Roman antiquity, proportion, harmony" data-fr="Antiquité gréco-romaine, proportion, harmonie" data-de="Griechisch-römische Antike, Proportion, Harmonie">Antichità greco-romana, proporzione, armonia</td><td data-it="Natura, Medioevo, folklore nordico, il Sublime" data-en="Nature, Middle Ages, Nordic folklore, the Sublime" data-fr="Nature, Moyen Âge, folklore nordique, le Sublime" data-de="Natur, Mittelalter, nordische Folklore, das Erhabene">Natura, Medioevo, folklore nordico, il Sublime</td></tr><tr><td data-it="Valore supremo" data-en="Supreme value" data-fr="Valeur suprême" data-de="Höchster Wert">Valore supremo</td><td data-it="Ragione, regola, decorum" data-en="Reason, rule, decorum" data-fr="Raison, règle, decorum" data-de="Vernunft, Regel, Dekorum">Ragione, regola, decorum</td><td data-it="Sentimento, spontaneità, genio individuale" data-en="Feeling, spontaneity, individual genius" data-fr="Sentiment, spontanéité, génie individuel" data-de="Gefühl, Spontaneität, individuelles Genie">Sentimento, spontaneità, genio individuale</td></tr><tr><td data-it="Concezione della natura" data-en="Conception of nature" data-fr="Conception de la nature" data-de="Naturkonzeption">Concezione della natura</td><td data-it="Naturaleza ordinata, giardino formale (à la française)" data-en="Ordered nature, formal garden (French style)" data-fr="Nature ordonnée, jardin formel (à la française)" data-de="Geordnete Natur, formaler Garten (auf französische Art)">Natura ordinata, giardino formale</td><td data-it="Natura selvaggia, tempeste, montagne, giardino romantico (all'inglese)" data-en="Wild nature, storms, mountains, romantic garden (English style)" data-fr="Nature sauvage, tempêtes, montagnes, jardin romantique (à l'anglaise)" data-de="Wilde Natur, Stürme, Berge, Romantischer Garten (englische Art)">Natura selvaggia, tempeste, montagne, giardino all'inglese</td></tr><tr><td data-it="Linguaggio" data-en="Language" data-fr="Langage" data-de="Sprache">Linguaggio</td><td data-it="Nobile, sorvegliato, classico" data-en="Noble, controlled, classical" data-fr="Noble, surveillé, classique" data-de="Edel, kontrolliert, klassisch">Nobile, sorvegliato, classico</td><td data-it="Intenso, emotivo, popolare, dialettale" data-en="Intense, emotional, popular, dialectal" data-fr="Intense, émotionnel, populaire, dialectal" data-de="Intensiv, emotional, volkstümlich, dialektal">Intenso, emotivo, popolare, dialettale</td></tr><tr><td data-it="Rapporto con il passato" data-en="Relationship with the past" data-fr="Rapport avec le passé" data-de="Verhältnis zur Vergangenheit">Rapporto con il passato</td><td data-it="Classicità greca e romana come modello assoluto" data-en="Greek and Roman antiquity as the absolute model" data-fr="Antiquité grecque et romaine comme modèle absolu" data-de="Griechische und römische Antike als absolutes Modell">Classicità greca e romana come modello assoluto</td><td data-it="Medioevo, origini nazionali, leggende celtiche" data-en="Middle Ages, national origins, Celtic legends" data-fr="Moyen Âge, origines nationales, légendes celtiques" data-de="Mittelalter, nationale Ursprünge, keltische Legenden">Medioevo, origini nazionali, leggende celtiche</td></tr><tr><td data-it="Figure di riferimento" data-en="Reference figures" data-fr="Figures de référence" data-de="Referenzfiguren">Figure di riferimento</td><td data-it="Winckelmann, Canova, Foscolo (aspetto formale), David" data-en="Winckelmann, Canova, Foscolo (formal aspect), David" data-fr="Winckelmann, Canova, Foscolo (aspect formel), David" data-de="Winckelmann, Canova, Foscolo (formaler Aspekt), David">Winckelmann, Canova, David (in pittura)</td><td data-it="Burke, Gray, Young, Rousseau, Goethe, Foscolo (aspetto contenutistico)" data-en="Burke, Gray, Young, Rousseau, Goethe, Foscolo (content aspect)" data-fr="Burke, Gray, Young, Rousseau, Goethe, Foscolo (aspect thématique)" data-de="Burke, Gray, Young, Rousseau, Goethe, Foscolo (inhaltlicher Aspekt)">Burke, Gray, Rousseau, Goethe, Foscolo</td></tr></tbody></table><div class="prose"><h3 data-it="Il caso Foscolo: un autore doppio" data-en="The Foscolo Case: a double author" data-fr="Le cas Foscolo: un auteur double" data-de="Der Fall Foscolo: ein zwiespältiger Autor">Il caso Foscolo: un autore doppio</h3><p data-it="Ugo Foscolo incarna perfettamente la tensione tra i due movimenti. Nei <em>Sepolcri</em> usa la forma neoclassica dell'endecasillabo sciolto e richiama eroi classici (Ettore, Elettra), ma il tema della morte, della memoria e del destino umano è profondamente preromantico. Nell'<em>Ortis</em> il pessimismo di fronte all'impossibile ideale è preromantico, ma l'impegno civile e patriottico è illuministico-neoclassico." data-en="Ugo Foscolo perfectly embodies the tension between the two movements. In the <em>Sepolcri</em> he uses the neoclassical form of blank hendecasyllables and invokes classical heroes (Hector, Electra), but the themes of death, memory, and human destiny are deeply pre-Romantic. In <em>Ortis</em>, the pessimism before the impossible ideal is pre-Romantic, but the civic and patriotic commitment is Enlightenment-Neoclassical." data-fr="Ugo Foscolo incarne parfaitement la tension entre les deux mouvements. Dans les <em>Sépulcres</em>, il utilise la forme néoclassique de l'hendécasyllabe libre et évoque des héros classiques, mais les thèmes de la mort et de la mémoire sont profondément préromantiques." data-de="Ugo Foscolo verkörpert die Spannung zwischen den beiden Bewegungen perfekt. In den <em>Gräbern</em> verwendet er die neoklassische Form des freien Elfsilblers und beschwört klassische Helden, aber die Themen Tod, Gedächtnis und menschliches Schicksal sind zutiefst vorromantisch.">Foscolo incarna perfettamente la tensione: forma neoclassica (endecasillabo sciolto, eroi classici), contenuto preromantico (morte, memoria, pessimismo).</p></div></div></section><!-- 
+     SEZIONE 7 — ARTE
+      --><section id="arte" class="section"><div class="content-wrapper"><div class="section-header"><h2 data-it="Il Preromanticismo in Arte" data-en="Pre-Romanticism in Art" data-fr="Le Préromantisme en Art" data-de="Die Vorromantik in der Kunst">Il Preromanticismo in Arte</h2><p data-it="Il Sublime e il tenebroso nella pittura e scultura europea" data-en="The Sublime and the dark in European painting and sculpture" data-fr="Le Sublime et le ténébreux dans la peinture et sculpture européennes" data-de="Das Erhabene und das Düstere in der europäischen Malerei und Skulptur">Il Sublime e il tenebroso nella pittura e scultura europea</p></div><div class="art-grid">
+
+<div class="art-card">
+  <div class="art-header">
+    <div class="art-title" data-it="Il Cavaliere, la Morte e il Diavolo" data-en="Knight, Death and the Devil" data-fr="Le Chevalier, la Mort et le Diable" data-de="Ritter, Tod und Teufel">Il Cavaliere, la Morte e il Diavolo</div>
+    <div class="art-author">Albrecht Dürer</div>
+    <div class="art-date">1513</div>
+  </div>
+  <div class="art-body">
+    <div class="art-desc" data-it="Incisione simbolica che raffigura un cavaliere stoico tra la morte e il diavolo. Prefigura il tema preromantico dell'eroe solitario di fronte all'oscurità." data-en="Symbolic engraving depicting a stoic knight between death and the devil. Prefigures the pre-Romantic theme of the solitary hero facing darkness." data-fr="Gravure symbolique représentant un chevalier stoïque entre la mort et le diable. Préfigure le thème préromantique du héros solitaire face à l'obscurité." data-de="Symbolischer Kupferstich, der einen stoischen Ritter zwischen Tod und Teufel zeigt. Antizipiert das vorromantische Thema des einsamen Helden angesichts der Finsternis.">Incisione simbolica: il cavaliere stoico tra la morte e il diavolo. Prefigura l'eroe preromantico solitario.</div>
+    <div class="art-footer">
+      <span class="art-tag" data-it="Incisione" data-en="Engraving" data-fr="Gravure" data-de="Kupferstich">Incisione</span>
+      <div class="art-links">
+        <a class="art-link view" href="https://www.wikiart.org/en/albrecht-durer/the-knight-death-and-the-devil-1513" target="_blank" rel="noopener" onclick="event.stopPropagation()" data-it="Vedi l'opera" data-en="View artwork" data-fr="Voir l'œuvre" data-de="Werk ansehen">Vedi l'opera</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="art-card">
+  <div class="art-header">
+    <div class="art-title" data-it="Il Sonno della Ragione Genera Mostri" data-en="The Sleep of Reason Produces Monsters" data-fr="Le Sommeil de la Raison Engendre des Monstres" data-de="Der Schlaf der Vernunft gebiert Ungeheuer">Il Sonno della Ragione Genera Mostri</div>
+    <div class="art-author">Francisco Goya</div>
+    <div class="art-date">1799 · Capricho n. 43</div>
+  </div>
+  <div class="art-body">
+    <div class="art-desc" data-it="Acquaforte dai Caprichos: un artista addormentato è circondato da pipistrelli e gufi. Critica l'irrazionalismo, ma anche i limiti della ragione da sola." data-en="Etching from the Caprichos: a sleeping artist surrounded by bats and owls. Critiques irrationalism, but also the limits of reason alone." data-fr="Eau-forte des Caprices: un artiste endormi entouré de chauves-souris et de hiboux. Critique l'irrationalisme mais aussi les limites de la seule raison." data-de="Radierung aus den Caprichos: Ein schlafender Künstler von Fledermäusen und Eulen umgeben. Kritisiert den Irrationalismus, aber auch die Grenzen der Vernunft allein.">Acquaforte dei Caprichos: la ragione che dorme genera mostri. Doppia critica all'irrazionale e ai limiti del razionalismo.</div>
+    <div class="art-footer">
+      <span class="art-tag" data-it="Acquaforte" data-en="Etching" data-fr="Eau-forte" data-de="Radierung">Acquaforte</span>
+      <div class="art-links">
+        <a class="art-link view" href="https://www.wikiart.org/en/francisco-goya/the-sleep-of-reason-produces-monsters-1799" target="_blank" rel="noopener" onclick="event.stopPropagation()" data-it="Museo del Prado" data-en="Museo del Prado" data-fr="Museo del Prado" data-de="Museo del Prado">Vedi su WikiArt</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="art-card">
+  <div class="art-header">
+    <div class="art-title" data-it="L'Incubo (The Nightmare)" data-en="The Nightmare" data-fr="Le Cauchemar" data-de="Der Nachtmahr">L'Incubo (The Nightmare)</div>
+    <div class="art-author">Henry Fuseli</div>
+    <div class="art-date">1781</div>
+  </div>
+  <div class="art-body">
+    <div class="art-desc" data-it="Una donna addormentata è oppressa da un demone incubo; sullo sfondo emerge un cavallo dagli occhi bianchi. Capolavoro dell'orrore preromantico e dell'inconscio." data-en="A sleeping woman is oppressed by a nightmare demon; in the background a horse with white eyes emerges. Masterpiece of pre-Romantic horror and the unconscious." data-fr="Une femme endormie est opprimée par un démon cauchemar; en arrière-plan émerge un cheval aux yeux blancs. Chef-d'œuvre de l'horreur préromantique et de l'inconscient." data-de="Eine schlafende Frau wird von einem Nachtmahr-Dämon bedrängt; im Hintergrund taucht ein Pferd mit weißen Augen auf. Meisterwerk des vorromantischen Horrors und des Unbewussten.">Donna oppressa da un demone nel sonno, cavallo dagli occhi bianchi sullo sfondo. Capolavoro dell'inconscio preromantico.</div>
+    <div class="art-footer">
+      <span class="art-tag" data-it="Pittura ad olio" data-en="Oil painting" data-fr="Peinture à l'huile" data-de="Ölgemälde">Pittura ad olio</span>
+      <div class="art-links">
+        <a class="art-link view" href="https://www.wikiart.org/en/henry-fuseli/the-nightmare-1781" target="_blank" rel="noopener" onclick="event.stopPropagation()" data-it="Vedi l'opera" data-en="View artwork" data-fr="Voir l'œuvre" data-de="Werk ansehen">Vedi l'opera</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="art-card">
+  <div class="art-header">
+    <div class="art-title" data-it="Annibale attraversa le Alpi nella tormenta" data-en="Hannibal Crossing the Alps in a Snowstorm" data-fr="Hannibal traversant les Alpes dans une tempête de neige" data-de="Hannibal überquert die Alpen im Schneesturm">Annibale attraversa le Alpi nella tormenta</div>
+    <div class="art-author">J.M.W. Turner</div>
+    <div class="art-date">1812</div>
+  </div>
+  <div class="art-body">
+    <div class="art-desc" data-it="Il vortice della tormenta travolge l'esercito di Annibale: la natura è potenza incontrollabile che schiaccia l'ambizione umana. Sublime turneriano per eccellenza." data-en="The snowstorm's vortex overwhelms Hannibal's army: nature is an uncontrollable power crushing human ambition. Turner's Sublime par excellence." data-fr="Le tourbillon de la tempête écrase l'armée d'Hannibal: la nature est une puissance incontrôlable qui broie l'ambition humaine. Le Sublime turnerien par excellence." data-de="Der Wirbel des Schneesturms überwältigt Hannibals Heer: Die Natur ist unkontrollierbare Macht, die menschlichen Ehrgeiz zermalmt. Turners Erhabenes schlechthin.">Il vortice della tempesta travolge l'esercito: la natura schiaccia l'ambizione umana. Sublime turneriano.</div>
+    <div class="art-footer">
+      <span class="art-tag" data-it="Pittura ad olio" data-en="Oil painting" data-fr="Peinture à l'huile" data-de="Ölgemälde">Pittura ad olio</span>
+      <div class="art-links">
+        <a class="art-link view" href="https://www.wikiart.org/en/william-turner/snow-storm-hannibal-and-his-army-crossing-the-alps-1812" target="_blank" rel="noopener" onclick="event.stopPropagation()" data-it="Tate Britain" data-en="Tate Britain" data-fr="Tate Britain" data-de="Tate Britain">Vedi su WikiArt</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="art-card">
+  <div class="art-header">
+    <div class="art-title" data-it="Il Viandante sul Mare di Nebbia" data-en="Wanderer above the Sea of Fog" data-fr="Le Voyageur contemplant une mer de nuages" data-de="Der Wanderer über dem Nebelmeer">Il Viandante sul Mare di Nebbia</div>
+    <div class="art-author">Caspar David Friedrich</div>
+    <div class="art-date">1818</div>
+  </div>
+  <div class="art-body">
+    <div class="art-desc" data-it="Un uomo di spalle contempla un mare di nebbia tra le montagne: l'individuo di fronte all'infinito. Icona assoluta del Sublime romantico e della solitudine preromantica." data-en="A man seen from behind contemplates a sea of fog among the mountains: the individual before the infinite. Absolute icon of the Romantic Sublime and pre-Romantic solitude." data-fr="Un homme de dos contemple une mer de brouillard entre les montagnes: l'individu face à l'infini. Icône absolue du Sublime romantique et de la solitude préromantique." data-de="Ein Mann von hinten betrachtet ein Nebelmeer zwischen den Bergen: das Individuum vor dem Unendlichen. Absolute Ikone des romantischen Erhabenen und der vorromantischen Einsamkeit.">Il viandante di spalle davanti all'infinito nebuloso. Icona assoluta del Sublime e della solitudine preromantica.</div>
+    <div class="art-footer">
+      <span class="art-tag" data-it="Pittura ad olio" data-en="Oil painting" data-fr="Peinture à l'huile" data-de="Ölgemälde">Pittura ad olio</span>
+      <div class="art-links">
+        <a class="art-link view" href="https://www.wikiart.org/en/caspar-david-friedrich/the-wanderer-above-the-sea-of-fog" target="_blank" rel="noopener" onclick="event.stopPropagation()" data-it="Wikimedia Commons" data-en="Wikimedia Commons" data-fr="Wikimedia Commons" data-de="Wikimedia Commons">Vedi su WikiArt</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="art-card">
+  <div class="art-header">
+    <div class="art-title" data-it="Ossian che evoca i fantasmi sul Lora" data-en="Ossian Evoking Ghosts on the Banks of the Lora" data-fr="Ossian évoquant les fantômes sur les rives du Lora" data-de="Ossian beschwört Geister am Ufer des Lora">Ossian che evoca i fantasmi sul Lora</div>
+    <div class="art-author">Anne-Louis Girodet</div>
+    <div class="art-date">1801</div>
+  </div>
+  <div class="art-body">
+    <div class="art-desc" data-it="Il bardo cieco Ossian evoca i guerrieri caduti in un paesaggio notturno e lunare. Opera commissionata da Napoleone, grande amante dell'ossianismo." data-en="The blind bard Ossian evokes fallen warriors in a nocturnal, moonlit landscape. A work commissioned by Napoleon, a great admirer of Ossianism." data-fr="Le barde aveugle Ossian évoque les guerriers tombés dans un paysage nocturne et lunaire. Œuvre commandée par Napoléon, grand admirateur de l'ossianisme." data-de="Der blinde Barde Ossian beschwört gefallene Krieger in einer nächtlichen Mondlandschaft. Von Napoleon in Auftrag gegeben, einem großen Bewunderer des Ossianismus.">Ossian cieco evoca i guerrieri caduti in un paesaggio lunare. Opera commissionata da Napoleone, ammiratore dell'ossianismo.</div>
+    <div class="art-footer">
+      <span class="art-tag" data-it="Pittura ad olio" data-en="Oil painting" data-fr="Peinture à l'huile" data-de="Ölgemälde">Pittura ad olio</span>
+      <div class="art-links">
+        <a class="art-link view" href="https://www.wikiart.org/en/anne-louis-girodet-de-roussy-trioson/ossian-receiving-the-ghosts-of-the-french-heroes" target="_blank" rel="noopener" onclick="event.stopPropagation()" data-it="Wikimedia Commons" data-en="Wikimedia Commons" data-fr="Wikimedia Commons" data-de="Wikimedia Commons">Vedi su WikiArt</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="art-card">
+  <div class="art-header">
+    <div class="art-title" data-it="Saturno che Divora i suoi Figli" data-en="Saturn Devouring His Son" data-fr="Saturne dévorant son fils" data-de="Saturn verschlingt seinen Sohn">Saturno che Divora i suoi Figli</div>
+    <div class="art-author">Francisco Goya</div>
+    <div class="art-date">1819–1823 · Pitture Nere</div>
+  </div>
+  <div class="art-body">
+    <div class="art-desc" data-it="Dalle Pitture Nere della Quinta del Sordo: Saturno divora un figlio con occhi sbarrati nell'orrore. Visione dell'irrazionale e del terrore che domina la storia umana." data-en="From the Black Paintings of the Quinta del Sordo: Saturn devours a son with wide-open eyes in horror. A vision of the irrational and terror that dominates human history." data-fr="Des Peintures Noires de la Quinta del Sordo: Saturne dévore un fils les yeux écarquillés d'horreur. Vision de l'irrationnel et de la terreur qui domine l'histoire humaine." data-de="Aus den Schwarzen Gemälden der Quinta del Sordo: Saturn verschlingt einen Sohn mit aufgerissenen Augen des Schreckens. Vision des Irrationalen und des Terrors in der Geschichte.">Dalle Pitture Nere: Saturno divora un figlio con occhi spalancati. L'orrore esistenziale nell'arte preromantica.</div>
+    <div class="art-footer">
+      <span class="art-tag" data-it="Affresco su tela" data-en="Mural on canvas" data-fr="Fresque sur toile" data-de="Fresko auf Leinwand">Affresco su tela</span>
+      <div class="art-links">
+        <a class="art-link view" href="https://www.wikiart.org/en/francisco-goya/saturn-devouring-his-son-1823-1" target="_blank" rel="noopener" onclick="event.stopPropagation()" data-it="Museo del Prado" data-en="Museo del Prado" data-fr="Museo del Prado" data-de="Museo del Prado">Vedi su WikiArt</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="art-card">
+  <div class="art-header">
+    <div class="art-title" data-it="Abbazia nel Querceto" data-en="Abbey in the Oak Forest" data-fr="Abbaye dans un bois de chênes" data-de="Abtei im Eichwald">Abbazia nel Querceto</div>
+    <div class="art-author">Caspar David Friedrich</div>
+    <div class="art-date">1809–1810</div>
+  </div>
+  <div class="art-body">
+    <div class="art-desc" data-it="Rovine gotiche di un'abbazia tra querce spoglie nella nebbia invernale: un corteo funebre attraversa il portale. Meditazione sulla morte, il tempo e le civiltà perdute." data-en="Gothic ruins of an abbey among bare oaks in winter fog: a funeral procession crosses the portal. Meditation on death, time, and lost civilizations." data-fr="Ruines gothiques d'une abbaye parmi des chênes nus dans le brouillard hivernal: une procession funèbre traverse le portail. Méditation sur la mort, le temps et les civilisations perdues." data-de="Gotische Ruinen einer Abtei zwischen kahlen Eichen im Winternebel: ein Leichenzug durchquert das Portal. Meditation über Tod, Zeit und verlorene Zivilisationen.">Rovine gotiche tra querce spoglie: un corteo funebre nella nebbia invernale. Meditazione sul tempo che consuma ogni cosa.</div>
+    <div class="art-footer">
+      <span class="art-tag" data-it="Pittura ad olio" data-en="Oil painting" data-fr="Peinture à l'huile" data-de="Ölgemälde">Pittura ad olio</span>
+      <div class="art-links">
+        <a class="art-link view" href="https://www.wikiart.org/en/caspar-david-friedrich/abbey-in-the-oak-forest-1810" target="_blank" rel="noopener" onclick="event.stopPropagation()" data-it="Wikimedia Commons" data-en="Wikimedia Commons" data-fr="Wikimedia Commons" data-de="Wikimedia Commons">Vedi su WikiArt</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div></div></section><!-- 
+     SEZIONE 8 — GLOSSARIO
+      --><section id="glossario" class="section"><div class="content-wrapper"><div class="section-header"><h2 data-it="Glossario" data-en="Glossary" data-fr="Glossaire" data-de="Glossar">Glossario</h2><p data-it="I termini fondamentali del movimento preromantico" data-en="The fundamental terms of the pre-Romantic movement" data-fr="Les termes fondamentaux du mouvement préromantique" data-de="Die grundlegenden Begriffe der vorromantischen Bewegung">I termini fondamentali del movimento preromantico</p></div><div><div class="glossary-item"><div class="glossary-term">Sublime</div><p class="glossary-def" data-it="Categoria estetica teorizzata da Edmund Burke (1757) e poi da Kant: ciò che è smisurato, oscuro, potente e terribile suscita un misto di terrore e ammirazione. Contrapposto al Bello (armonioso, ordinato), il Sublime evoca l'infinito e l'incommensurabile." data-en="Aesthetic category theorized by Edmund Burke (1757) and then Kant: that which is vast, dark, powerful, and terrible arouses a mixture of terror and admiration. Contrasted with the Beautiful (harmonious, ordered), the Sublime evokes the infinite and the immeasurable." data-fr="Catégorie esthétique théorisée par Edmund Burke (1757) puis Kant: ce qui est immense, sombre, puissant et terrible suscite un mélange de terreur et d'admiration." data-de="Ästhetische Kategorie, theoretisiert von Edmund Burke (1757) und Kant: Das Unermessliche, Dunkle, Mächtige und Schreckliche weckt eine Mischung aus Terror und Bewunderung.">Categoria estetica teorizzata da Edmund Burke (1757) e poi da Kant: ciò che è smisurato, oscuro, potente e terribile suscita un misto di terrore e ammirazione. Contrapposto al Bello (armonioso, ordinato), il Sublime evoca l'infinito e l'incommensurabile.</p></div><div class="glossary-item"><div class="glossary-term">Sturm und Drang</div><p class="glossary-def" data-it="«Tempesta e Impeto» in tedesco. Movimento letterario tedesco (1767–1785) che esalta il genio individuale, la spontaneità, le passioni, la ribellione contro le regole classiche e l'autorità. Figure principali: il giovane Goethe, Schiller, Herder, Klinger (da cui prende il nome)." data-en="'Storm and Stress' in German. German literary movement (1767–1785) that exalts individual genius, spontaneity, passions, and rebellion against classical rules and authority. Main figures: the young Goethe, Schiller, Herder, Klinger (from whom it takes its name)." data-fr="«Tempête et Élan» en allemand. Mouvement littéraire allemand (1767–1785) qui exalte le génie individuel, la spontanéité, les passions, la rébellion contre les règles classiques et l'autorité." data-de="«Sturm und Drang» auf Deutsch. Deutsche Literaturbewegung (1767–1785), die das individuelle Genie, Spontaneität, Leidenschaften und Rebellion gegen klassische Regeln und Autorität preist.">«Tempesta e Impeto» in tedesco. Movimento letterario tedesco (1767–1785) che esalta il genio individuale, la spontaneità, le passioni, la ribellione contro le regole classiche e l'autorità. Figure principali: Goethe, Schiller, Herder.</p></div><div class="glossary-item"><div class="glossary-term">Graveyard Poetry (Poesia Sepolcrale)</div><p class="glossary-def" data-it="Corrente poetica inglese della metà del XVIII secolo caratterizzata dalla meditazione sui cimiteri, sulla morte e sul tempo. Autori principali: Edward Young (<em>Night Thoughts</em>), Thomas Gray (<em>Elegy</em>), Robert Blair (<em>The Grave</em>). Influenzò profondamente Foscolo e i Sepolcri." data-en="English poetic current of the mid-18th century characterized by meditation on cemeteries, death, and time. Main authors: Edward Young (<em>Night Thoughts</em>), Thomas Gray (<em>Elegy</em>), Robert Blair (<em>The Grave</em>). Deeply influenced Foscolo and his Sepolcri." data-fr="Courant poétique anglais du milieu du XVIIIe siècle caractérisé par la méditation sur les cimetières, la mort et le temps. Auteurs principaux: Edward Young, Thomas Gray, Robert Blair." data-de="Englische Dichterströmung der Mitte des 18. Jahrhunderts, geprägt von Meditationen über Friedhöfe, Tod und Zeit. Hauptautoren: Young, Gray, Blair.">Corrente poetica inglese della metà del XVIII secolo. Meditazione su cimiteri, morte, tempo. Young, Gray, Blair. Influenzò Foscolo e i Sepolcri.</p></div><div class="glossary-item"><div class="glossary-term">Werterismo</div><p class="glossary-def" data-it="Atteggiamento culturale derivato dal romanzo di Goethe <em>I dolori del giovane Werther</em> (1774): esaltazione del sentimento, malinconia, infelicità amorosa, conflitto con la realtà e tendenza all'autodistruzione. Il termine «Effetto Werther» indica ancora oggi il fenomeno di suicidi per emulazione." data-en="Cultural attitude derived from Goethe's novel <em>The Sorrows of Young Werther</em> (1774): exaltation of feeling, melancholy, unhappy love, conflict with reality, and tendency toward self-destruction. The term 'Werther effect' still today refers to copycat suicides." data-fr="Attitude culturelle dérivée du roman de Goethe <em>Les Souffrances du jeune Werther</em> (1774): exaltation du sentiment, mélancolie, amour malheureux, conflit avec la réalité." data-de="Kulturelle Haltung, abgeleitet von Goethes Roman <em>Die Leiden des jungen Werthers</em> (1774): Überhöhung des Gefühls, Melancholie, unglückliche Liebe, Konflikt mit der Realität.">Atteggiamento culturale dal romanzo di Goethe (1774): esaltazione del sentimento, malinconia, conflitto ideale-realtà, autodistruzione. L'«Effetto Werther» indica ancora oggi i suicidi per emulazione.</p></div><div class="glossary-item"><div class="glossary-term">Weltschmerz</div><p class="glossary-def" data-it="«Dolore del mondo» in tedesco. Termine che indica il senso di angoscia e malinconia derivante dal divario tra il mondo ideale desiderato dall'individuo e la realtà meschina e deludente. Condizione tipica dell'eroe preromantico e poi romantico." data-en="'World-pain' in German. Term denoting the sense of anguish and melancholy arising from the gap between the ideal world desired by the individual and the petty, disappointing reality. Typical condition of the pre-Romantic and later Romantic hero." data-fr="«Douleur du monde» en allemand. Terme désignant le sentiment d'angoisse et de mélancolie résultant de l'écart entre le monde idéal désiré par l'individu et la réalité décevante." data-de="«Weltschmerz» auf Deutsch. Begriff für das Gefühl von Angst und Melancholie, das aus der Kluft zwischen der idealen Welt, die der Einzelne wünscht, und der enttäuschenden Realität entsteht.">«Dolore del mondo» in tedesco. Angoscia derivante dal divario tra il mondo ideale desiderato e la realtà deludente. Condizione tipica dell'eroe preromantico.</p></div><div class="glossary-item"><div class="glossary-term">Romanzo Gotico</div><p class="glossary-def" data-it="Genere narrativo nato in Inghilterra con <em>Il Castello di Otranto</em> di Walpole (1765). Caratterizzato da ambientazioni medievali, castelli oscuri, fantasmi, atmosfere di terrore e mistero. Autori principali: Walpole, Ann Radcliffe (<em>I Misteri di Udolpho</em>), Matthew Lewis (<em>Il Monaco</em>)." data-en="Narrative genre born in England with Walpole's <em>The Castle of Otranto</em> (1765). Characterized by medieval settings, dark castles, ghosts, and atmospheres of terror and mystery. Main authors: Walpole, Ann Radcliffe (<em>The Mysteries of Udolpho</em>), Matthew Lewis (<em>The Monk</em>)." data-fr="Genre narratif né en Angleterre avec <em>Le Château d'Otrante</em> de Walpole (1765). Caractérisé par des décors médiévaux, des châteaux sombres, des fantômes et des atmosphères de terreur et de mystère." data-de="Literaturgenre, das in England mit Walpoles <em>Das Schloss von Otranto</em> (1765) entstand. Geprägt von mittelalterlichen Schauplätzen, dunklen Schlössern, Geistern und Atmosphären des Terrors.">Genere narrativo inglese: castelli medievali, fantasmi, terrore, mistero. Walpole, Radcliffe, Lewis. Anticipa il romanzo horror moderno.</p></div><div class="glossary-item"><div class="glossary-term">Primitivismo</div><p class="glossary-def" data-it="Tendenza a valorizzare le società primitive e i popoli non civilizzati come esempi di autenticità e bontà naturale. Teorizzato da Rousseau con il mito del «buon selvaggio»: l'uomo nello stato di natura è buono, la civiltà lo corrompe." data-en="Tendency to value primitive societies and uncivilized peoples as examples of natural authenticity and goodness. Theorized by Rousseau with the myth of the 'noble savage': man in the state of nature is good, civilization corrupts him." data-fr="Tendance à valoriser les sociétés primitives comme exemples d'authenticité naturelle. Théorisé par Rousseau avec le mythe du «bon sauvage»." data-de="Tendenz, primitive Gesellschaften als Beispiele natürlicher Authentizität zu bewerten. Von Rousseau mit dem Mythos des «edlen Wilden» theoretisiert.">Valorizzazione delle società primitive come esempi di autenticità. Rousseau e il «buon selvaggio»: la civiltà corrompe l'uomo naturalmente buono.</p></div><div class="glossary-item"><div class="glossary-term">Ossianismo</div><p class="glossary-def" data-it="Corrente letteraria ispirata ai presunti <em>Canti di Ossian</em> di James Macpherson (1762–63), poi dimostrati falsi. Diffuse in tutta Europa il gusto per la poesia nordica, il bardo primitivo, il paesaggio selvaggio, la malinconia celtica. Influenzò Goethe, Foscolo, Cesarotti, Alfieri e persino Napoleone." data-en="Literary current inspired by the supposed <em>Songs of Ossian</em> by James Macpherson (1762–63), later proven fake. Spread throughout Europe the taste for Nordic poetry, the primitive bard, wild landscape, and Celtic melancholy. Influenced Goethe, Foscolo, Cesarotti, and even Napoleon." data-fr="Courant littéraire inspiré des prétendus <em>Chants d'Ossian</em> de James Macpherson (1762–63), plus tard démontrés faux. Diffusa dans toute l'Europe le goût pour la poésie nordique." data-de="Literarische Strömung, inspiriert von James Macphersons angeblichen <em>Gesängen Ossians</em> (1762–63), später als Fälschung entlarvt. Verbreitete den Geschmack für nordische Poesie in ganz Europa.">Corrente ispirata ai falsi <em>Canti di Ossian</em> di Macpherson (1762–63). Diffuse gusto per poesia nordica, bardo primitivo, paesaggio selvaggio, malinconia celtica.</p></div></div></div></section><!-- 
+     SEZIONE 9 — QUIZ
+      --><section id="quiz" class="section"><div id="quiz-section" class="content-wrapper"><div class="section-header"><h2 data-it="Quiz — 20 Domande" data-en="Quiz — 20 Questions" data-fr="Quiz — 20 Questions" data-de="Quiz — 20 Fragen">Quiz — 20 Domande</h2><p data-it="Metti alla prova le tue conoscenze sul preromanticismo" data-en="Test your knowledge of pre-Romanticism" data-fr="Testez vos connaissances sur le préromantisme" data-de="Testen Sie Ihr Wissen über die Vorromantik">Metti alla prova le tue conoscenze sul preromanticismo</p></div><div id="quiz-main"><div class="quiz-progress" id="quiz-progress"></div><div class="quiz-card"><div class="quiz-num" id="quiz-num"></div><div class="quiz-q" id="quiz-q"></div><div class="quiz-options" id="quiz-opts"></div><div class="quiz-feedback" id="quiz-fb"></div></div><div class="quiz-nav"><button class="quiz-btn secondary" id="btn-prev" onclick="quizNav(-1)"><span data-it="Indietro" data-en="Back" data-fr="Retour" data-de="Zurück">Indietro</span></button><button class="quiz-btn" id="btn-next" onclick="quizNav(1)"><span data-it="Avanti" data-en="Next" data-fr="Suivant" data-de="Weiter">Avanti</span></button></div></div><div class="quiz-score" id="quiz-score"><h2 data-it="Quiz Completato!" data-en="Quiz Complete!" data-fr="Quiz Terminé!" data-de="Quiz Abgeschlossen!">Quiz Completato!</h2><div class="score-num" id="score-display"></div><p id="score-msg"></p><button class="quiz-btn" onclick="restartQuiz()" style="margin-top:24px" data-it="Ricomincia" data-en="Restart" data-fr="Recommencer" data-de="Neu starten">Ricomincia</button></div></div></section><!-- FOOTER --><footer><p><span>Preromanticismo in Europa</span>  App educativa multilingue  IT / EN / FR / DE</p><p style="margin-top:6px;font-size:0.78rem;opacity:.6" data-it="Contenuti a fini educativi. Le opere d'arte sono collegate alle rispettive pagine Wikipedia." data-en="Content for educational purposes. Artworks are linked to their respective Wikipedia pages." data-fr="Contenu à des fins éducatives. Les œuvres d'art sont liées à leurs pages Wikipedia respectives." data-de="Inhalte zu Bildungszwecken. Kunstwerke sind mit ihren jeweiligen Wikipedia-Seiten verknüpft.">Contenuti a fini educativi. Le opere d'arte sono collegate alle rispettive pagine Wikipedia.</p></footer><script>
+//  LANGUAGE SYSTEM 
+let currentLang = 'it';
+
+function setLang(lang) {
+  currentLang = lang;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  document.querySelector(`.lang-btn[onclick="setLang('${lang}')"]`).classList.add('active');
+  
+  document.querySelectorAll('[data-' + lang + ']').forEach(el => {
+    el.innerHTML = el.getAttribute('data-' + lang);
+  });
+  
+  // Re-render quiz question
+  renderQuizQuestion();
+}
+
+//  NAVIGATION 
+function showSection(id) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+  window.scrollTo({top: document.getElementById('main-nav').offsetTop - 30, behavior: 'smooth'});
+}
+
+//  QUIZ DATA 
+const quizData = [
+  {
+    q: { it:"In quale periodo si sviluppa il preromanticismo europeo?", en:"In which period did European pre-Romanticism develop?", fr:"À quelle période le préromantisme européen s'est-il développé?", de:"In welchem Zeitraum entwickelte sich die europäische Vorromantik?" },
+    opts: {
+      it:["Prima metà del XVII secolo","Seconda metà del XVIII secolo (1740–1800)","Inizio del XIX secolo","Tutto il XVIII secolo"],
+      en:["First half of the 17th century","Second half of the 18th century (1740–1800)","Beginning of the 19th century","Throughout the 18th century"],
+      fr:["Première moitié du XVIIe siècle","Seconde moitié du XVIIIe siècle (1740–1800)","Début du XIXe siècle","Tout le XVIIIe siècle"],
+      de:["Erste Hälfte des 17. Jahrhunderts","Zweite Hälfte des 18. Jahrhunderts (1740–1800)","Anfang des 19. Jahrhunderts","Das gesamte 18. Jahrhundert"]
+    },
+    correct: 1,
+    exp: { it:"Il preromanticismo si sviluppa nella seconda metà del XVIII secolo, circa 1740–1800, come reazione al razionalismo illuministico.", en:"Pre-Romanticism developed in the second half of the 18th century, approximately 1740–1800, as a reaction against Enlightenment rationalism.", fr:"Le préromantisme s'est développé dans la seconde moitié du XVIIIe siècle, environ 1740–1800, en réaction contre le rationalisme des Lumières.", de:"Die Vorromantik entwickelte sich in der zweiten Hälfte des 18. Jahrhunderts, ca. 1740–1800, als Reaktion auf den aufklärerischen Rationalismus." }
+  },
+  {
+    q: { it:"Chi teorizzò la categoria del «Sublime» nel 1757?", en:"Who theorized the category of the 'Sublime' in 1757?", fr:"Qui a théorisé la catégorie du «Sublime» en 1757?", de:"Wer theoretisierte 1757 die Kategorie des «Erhabenen»?" },
+    opts: {
+      it:["Jean-Jacques Rousseau","Thomas Gray","Edmund Burke","Immanuel Kant"],
+      en:["Jean-Jacques Rousseau","Thomas Gray","Edmund Burke","Immanuel Kant"],
+      fr:["Jean-Jacques Rousseau","Thomas Gray","Edmund Burke","Emmanuel Kant"],
+      de:["Jean-Jacques Rousseau","Thomas Gray","Edmund Burke","Immanuel Kant"]
+    },
+    correct: 2,
+    exp: { it:"Edmund Burke pubblicò nel 1757 la 'Ricerca filosofica sull'origine delle nostre idee del Sublime e del Bello', distinzione fondamentale per l'estetica preromantica.", en:"Edmund Burke published in 1757 his 'Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful', a foundational distinction for pre-Romantic aesthetics.", fr:"Edmund Burke a publié en 1757 sa 'Recherche philosophique sur l'origine de nos idées du Sublime et du Beau'.", de:"Edmund Burke veröffentlichte 1757 seine 'Philosophische Untersuchung über den Ursprung unserer Ideen vom Erhabenen und Schönen'." }
+  },
+  {
+    q: { it:"Come si chiama il movimento letterario tedesco della seconda metà del '700 che esalta genio e ribellione?", en:"What is the name of the German literary movement of the second half of the 18th century that exalts genius and rebellion?", fr:"Comment s'appelle le mouvement littéraire allemand de la seconde moitié du XVIIIe siècle qui exalte le génie et la rébellion?", de:"Wie heißt die deutsche Literaturbewegung der zweiten Hälfte des 18. Jahrhunderts, die Genie und Rebellion preist?" },
+    opts: {
+      it:["Biedermeier","Sturm und Drang","Aufklärung","Romantik"],
+      en:["Biedermeier","Sturm und Drang","Aufklärung","Romantik"],
+      fr:["Biedermeier","Sturm und Drang","Aufklärung","Romantik"],
+      de:["Biedermeier","Sturm und Drang","Aufklärung","Romantik"]
+    },
+    correct: 1,
+    exp: { it:"Lo Sturm und Drang («Tempesta e Impeto», 1767–1785) è il movimento tedesco che esalta il genio individuale, le passioni e la ribellione contro le regole classiche.", en:"Sturm und Drang ('Storm and Stress', 1767–1785) is the German movement that exalts individual genius, passions, and rebellion against classical rules.", fr:"Le Sturm und Drang («Tempête et Élan», 1767–1785) est le mouvement allemand qui exalte le génie individuel, les passions et la rébellion.", de:"Sturm und Drang (1767–1785) ist die deutsche Bewegung, die individuelles Genie, Leidenschaften und Rebellion gegen klassische Regeln preist." }
+  },
+  {
+    q: { it:"Chi è l'autore de 'I dolori del giovane Werther' (1774)?", en:"Who is the author of 'The Sorrows of Young Werther' (1774)?", fr:"Qui est l'auteur des 'Souffrances du jeune Werther' (1774)?", de:"Wer ist der Autor von 'Die Leiden des jungen Werthers' (1774)?" },
+    opts: {
+      it:["Friedrich Schiller","James Macpherson","Johann Wolfgang von Goethe","Heinrich Heine"],
+      en:["Friedrich Schiller","James Macpherson","Johann Wolfgang von Goethe","Heinrich Heine"],
+      fr:["Friedrich Schiller","James Macpherson","Johann Wolfgang von Goethe","Heinrich Heine"],
+      de:["Friedrich Schiller","James Macpherson","Johann Wolfgang von Goethe","Heinrich Heine"]
+    },
+    correct: 2,
+    exp: { it:"Il Werther è uno dei capolavori del giovane Goethe e manifesto del Werterismo. Scatenò un'epidemia di suicidi per emulazione in Europa.", en:"Werther is one of young Goethe's masterpieces and a manifesto of Wertherism. It triggered a wave of copycat suicides across Europe.", fr:"Le Werther est l'un des chefs-d'œuvre du jeune Goethe et manifeste du werthérisme. Il a déclenché une épidémie de suicides par émulation.", de:"Werther ist eines der Meisterwerke des jungen Goethe und Manifest des Werterismus. Es löste eine Welle von Nachahmungssuiziden aus." }
+  },
+  {
+    q: { it:"Quale opera di Ugo Foscolo è una risposta alla legge napoleonica sulle sepolture?", en:"Which work by Ugo Foscolo is a response to the Napoleonic law on burials?", fr:"Quelle œuvre d'Ugo Foscolo est une réponse à la loi napoléonienne sur les sépultures?", de:"Welches Werk von Ugo Foscolo ist eine Antwort auf das napoleonische Gesetz über Bestattungen?" },
+    opts: {
+      it:["Le Grazie","Ultime lettere di Jacopo Ortis","Dei Sepolcri","A Zacinto"],
+      en:["Le Grazie","Last Letters of Jacopo Ortis","On Sepulchres","To Zante"],
+      fr:["Les Grâces","Dernières lettres de Jacopo Ortis","Des Sépulcres","À Zante"],
+      de:["Le Grazie","Letzte Briefe des Jacopo Ortis","Von den Gräbern","An Zakynthos"]
+    },
+    correct: 2,
+    exp: { it:"I Sepolcri (1807) sono una risposta al decreto napoleonico di Saint-Cloud che vietava le sepolture nelle chiese. Foscolo canta la funzione civile delle tombe come luogo di memoria.", en:"On Sepulchres (1807) is a response to Napoleon's Saint-Cloud decree forbidding burials in churches. Foscolo sings the civic function of tombs as places of memory.", fr:"Les Sépulcres (1807) sont une réponse au décret napoléonien de Saint-Cloud interdisant les sépultures dans les églises.", de:"Von den Gräbern (1807) ist eine Antwort auf Napoleons Saint-Cloud-Dekret, das Kirchenbestattungen verbot." }
+  },
+  {
+    q: { it:"Chi inventò i presunti 'Canti di Ossian', poi dimostrati falsi?", en:"Who invented the supposed 'Songs of Ossian', later proven fake?", fr:"Qui a inventé les prétendus 'Chants d'Ossian', plus tard démontrés faux?", de:"Wer erfand die angeblichen 'Gesänge Ossians', die später als Fälschung entlarvt wurden?" },
+    opts: {
+      it:["Thomas Percy","James Macpherson","Walter Scott","Samuel Johnson"],
+      en:["Thomas Percy","James Macpherson","Walter Scott","Samuel Johnson"],
+      fr:["Thomas Percy","James Macpherson","Walter Scott","Samuel Johnson"],
+      de:["Thomas Percy","James Macpherson","Walter Scott","Samuel Johnson"]
+    },
+    correct: 1,
+    exp: { it:"James Macpherson (1760–63) pubblicò i presunti 'Canti di Ossian', bardo scozzese del III sec. Erano in realtà composizioni di Macpherson stesso, ma ebbero enorme influenza in tutta Europa.", en:"James Macpherson (1760–63) published the supposed poems of Ossian, a 3rd-century Scottish bard. They were actually Macpherson's own compositions, but had enormous influence across Europe.", fr:"James Macpherson (1760–63) a publié les prétendus poèmes d'Ossian. En réalité des compositions de Macpherson lui-même, ils ont eu une énorme influence en Europe.", de:"James Macpherson (1760–63) veröffentlichte die angeblichen Gedichte Ossians. In Wirklichkeit eigene Kompositionen, hatten sie enormen Einfluss in ganz Europa." }
+  },
+  {
+    q: { it:"Quale filosofo francese teorizzò il «buon selvaggio» e il ritorno alla natura?", en:"Which French philosopher theorized the 'noble savage' and the return to nature?", fr:"Quel philosophe français a théorisé le «bon sauvage» et le retour à la nature?", de:"Welcher französische Philosoph theoretisierte den «edlen Wilden» und die Rückkehr zur Natur?" },
+    opts: {
+      it:["Voltaire","Denis Diderot","Jean-Jacques Rousseau","Montesquieu"],
+      en:["Voltaire","Denis Diderot","Jean-Jacques Rousseau","Montesquieu"],
+      fr:["Voltaire","Denis Diderot","Jean-Jacques Rousseau","Montesquieu"],
+      de:["Voltaire","Denis Diderot","Jean-Jacques Rousseau","Montesquieu"]
+    },
+    correct: 2,
+    exp: { it:"Rousseau teorizzò che l'uomo nello stato di natura è naturalmente buono; è la società civile a corrompere e degradare l'individuo. Il 'buon selvaggio' diventa modello di autenticità preromantica.", en:"Rousseau theorized that man in the state of nature is naturally good; it is civil society that corrupts and degrades the individual. The 'noble savage' becomes a model of pre-Romantic authenticity.", fr:"Rousseau a théorisé que l'homme à l'état de nature est naturellement bon; c'est la société civile qui corrompt et dégrade l'individu.", de:"Rousseau theoretisierte, dass der Mensch im Naturzustand von Natur aus gut ist; die Zivilgesellschaft korrumpiert und degradiert das Individuum." }
+  },
+  {
+    q: { it:"Quale opera è considerata il primo romanzo gotico della storia?", en:"Which work is considered the first Gothic novel in history?", fr:"Quelle œuvre est considérée comme le premier roman gothique de l'histoire?", de:"Welches Werk gilt als der erste Schauerroman der Geschichte?" },
+    opts: {
+      it:["I Misteri di Udolpho","Il Monaco","Il Castello di Otranto","Frankenstein"],
+      en:["The Mysteries of Udolpho","The Monk","The Castle of Otranto","Frankenstein"],
+      fr:["Les Mystères d'Udolphe","Le Moine","Le Château d'Otrante","Frankenstein"],
+      de:["Die Mysterien von Udolpho","Der Mönch","Das Schloss von Otranto","Frankenstein"]
+    },
+    correct: 2,
+    exp: { it:"Il Castello di Otranto di Horace Walpole (1765) è generalmente considerato il primo romanzo gotico, inaugurando ambientazioni medievali, fantasmi e atmosfere di terrore.", en:"The Castle of Otranto by Horace Walpole (1765) is generally considered the first Gothic novel, inaugurating medieval settings, ghosts, and atmospheres of terror.", fr:"Le Château d'Otrante de Horace Walpole (1765) est généralement considéré comme le premier roman gothique.", de:"Das Schloss von Otranto von Horace Walpole (1765) gilt allgemein als erster Schauerroman." }
+  },
+  {
+    q: { it:"Quale traduttore italiano diffuse i Canti di Ossian in Italia nel 1763?", en:"Which Italian translator spread the Songs of Ossian in Italy in 1763?", fr:"Quel traducteur italien a diffusé les Chants d'Ossian en Italie en 1763?", de:"Welcher italienische Übersetzer verbreitete 1763 die Ossian-Gesänge in Italien?" },
+    opts: {
+      it:["Giuseppe Parini","Vincenzo Monti","Melchiorre Cesarotti","Vittorio Alfieri"],
+      en:["Giuseppe Parini","Vincenzo Monti","Melchiorre Cesarotti","Vittorio Alfieri"],
+      fr:["Giuseppe Parini","Vincenzo Monti","Melchiorre Cesarotti","Vittorio Alfieri"],
+      de:["Giuseppe Parini","Vincenzo Monti","Melchiorre Cesarotti","Vittorio Alfieri"]
+    },
+    correct: 2,
+    exp: { it:"Melchiorre Cesarotti tradusse i Poemi di Ossian nel 1763, opera fondamentale per diffondere il gusto preromantico nordico nella letteratura italiana.", en:"Melchiorre Cesarotti translated Ossian's Poems in 1763, a foundational work for spreading the Nordic pre-Romantic taste in Italian literature.", fr:"Melchiorre Cesarotti a traduit les Poèmes d'Ossian en 1763, œuvre fondamentale pour diffuser le goût préromantique nordique dans la littérature italienne.", de:"Melchiorre Cesarotti übersetzte 1763 Ossians Gedichte, ein grundlegendes Werk zur Verbreitung des nordischen vorromantischen Geschmacks in der italienischen Literatur." }
+  },
+  {
+    q: { it:"Cos'è il 'Weltschmerz'?", en:"What is 'Weltschmerz'?", fr:"Qu'est-ce que le 'Weltschmerz'?", de:"Was ist der 'Weltschmerz'?" },
+    opts: {
+      it:["Una città tedesca","Il dolore del mondo: divario tra ideale e realtà","Un genere musicale del '700","Il termine tedesco per 'Sublime'"],
+      en:["A German city","World-pain: the gap between ideal and reality","A musical genre of the 18th century","The German term for 'Sublime'"],
+      fr:["Une ville allemande","La douleur du monde: écart entre idéal et réalité","Un genre musical du XVIIIe siècle","Le terme allemand pour 'Sublime'"],
+      de:["Eine deutsche Stadt","Weltschmerz: die Kluft zwischen Ideal und Wirklichkeit","Ein Musikgenre des 18. Jahrhunderts","Der deutsche Begriff für 'Erhaben'"]
+    },
+    correct: 1,
+    exp: { it:"Il Weltschmerz («dolore del mondo») indica l'angoscia derivante dal divario tra il mondo ideale che l'individuo desidera e la realtà deludente. È una condizione tipica dell'eroe preromantico.", en:"Weltschmerz ('world-pain') denotes the anguish arising from the gap between the ideal world the individual desires and the disappointing reality. It is a typical condition of the pre-Romantic hero.", fr:"Le Weltschmerz («douleur du monde») désigne l'angoisse résultant de l'écart entre le monde idéal désiré par l'individu et la réalité décevante.", de:"Weltschmerz bezeichnet die Qual, die aus der Kluft zwischen der idealen Welt, die das Individuum begehrt, und der enttäuschenden Wirklichkeit entsteht." }
+  },
+  {
+    q: { it:"Quale pittore tedesco dipinse 'Il Viandante sul Mare di Nebbia' (1818)?", en:"Which German painter painted 'Wanderer above the Sea of Fog' (1818)?", fr:"Quel peintre allemand a peint 'Le Voyageur contemplant une mer de nuages' (1818)?", de:"Welcher deutsche Maler malte 'Der Wanderer über dem Nebelmeer' (1818)?" },
+    opts: {
+      it:["J.M.W. Turner","Henry Fuseli","Caspar David Friedrich","Francisco Goya"],
+      en:["J.M.W. Turner","Henry Fuseli","Caspar David Friedrich","Francisco Goya"],
+      fr:["J.M.W. Turner","Henry Fuseli","Caspar David Friedrich","Francisco Goya"],
+      de:["J.M.W. Turner","Henry Fuseli","Caspar David Friedrich","Francisco Goya"]
+    },
+    correct: 2,
+    exp: { it:"Caspar David Friedrich (1774–1840) è il pittore preromantico e romantico tedesco per eccellenza. Il Viandante sul Mare di Nebbia è il suo capolavoro: l'individuo solitario di fronte all'immensità della natura.", en:"Caspar David Friedrich (1774–1840) is the quintessential German pre-Romantic and Romantic painter. Wanderer above the Sea of Fog is his masterpiece: the solitary individual before the immensity of nature.", fr:"Caspar David Friedrich (1774–1840) est le peintre préromantique et romantique allemand par excellence.", de:"Caspar David Friedrich (1774–1840) ist der schlechthin deutsche vor- und frühromantische Maler. Der Wanderer über dem Nebelmeer ist sein Meisterwerk." }
+  },
+  {
+    q: { it:"L'opera 'Ultime lettere di Jacopo Ortis' di Foscolo è influenzata da quale romanzo straniero?", en:"Foscolo's 'Last Letters of Jacopo Ortis' was influenced by which foreign novel?", fr:"L'œuvre 'Dernières lettres de Jacopo Ortis' de Foscolo est influencée par quel roman étranger?", de:"Von welchem ausländischen Roman wurde Foscolos 'Letzte Briefe des Jacopo Ortis' beeinflusst?" },
+    opts: {
+      it:["Julie di Rousseau","Il Castello di Otranto di Walpole","I dolori del giovane Werther di Goethe","I Canti di Ossian di Macpherson"],
+      en:["Julie by Rousseau","The Castle of Otranto by Walpole","The Sorrows of Young Werther by Goethe","The Songs of Ossian by Macpherson"],
+      fr:["Julie de Rousseau","Le Château d'Otrante de Walpole","Les Souffrances du jeune Werther de Goethe","Les Chants d'Ossian de Macpherson"],
+      de:["Julie von Rousseau","Das Schloss von Otranto von Walpole","Die Leiden des jungen Werthers von Goethe","Die Gesänge Ossians von Macpherson"]
+    },
+    correct: 2,
+    exp: { it:"L'Ortis di Foscolo (1802) è fortemente influenzato dal Werther di Goethe: entrambi usano la forma epistolare, entrambi i protagonisti si suicidano per l'impossibilità di realizzare i propri ideali.", en:"Foscolo's Ortis (1802) is strongly influenced by Goethe's Werther: both use the epistolary form, and both protagonists commit suicide because of the impossibility of realizing their ideals.", fr:"L'Ortis de Foscolo (1802) est fortement influencé par le Werther de Goethe: tous deux utilisent la forme épistolaire, et tous deux les protagonistes se suicident.", de:"Foscolos Ortis (1802) ist stark von Goethes Werther beeinflusst: Beide verwenden die Briefform, beide Protagonisten sterben durch Suizid." }
+  },
+  {
+    q: { it:"In quale nazione il preromanticismo ha la forma dello 'Sturm und Drang'?", en:"In which nation did pre-Romanticism take the form of 'Sturm und Drang'?", fr:"Dans quelle nation le préromantisme a-t-il pris la forme du 'Sturm und Drang'?", de:"In welcher Nation nahm die Vorromantik die Form des 'Sturm und Drang' an?" },
+    opts: {
+      it:["Gran Bretagna","Francia","Germania","Italia"],
+      en:["Great Britain","France","Germany","Italy"],
+      fr:["Grande-Bretagne","France","Allemagne","Italie"],
+      de:["Großbritannien","Frankreich","Deutschland","Italien"]
+    },
+    correct: 2,
+    exp: { it:"Lo Sturm und Drang è specificamente la forma tedesca del preromanticismo, sviluppatosi tra il 1767 e il 1785 con figure come Goethe, Schiller e Herder.", en:"Sturm und Drang is specifically the German form of pre-Romanticism, developed between 1767 and 1785 with figures like Goethe, Schiller, and Herder.", fr:"Le Sturm und Drang est spécifiquement la forme allemande du préromantisme, développée entre 1767 et 1785.", de:"Sturm und Drang ist speziell die deutsche Form der Vorromantik, die sich zwischen 1767 und 1785 mit Goethe, Schiller und Herder entwickelte." }
+  },
+  {
+    q: { it:"Quale pittore spagnolo dipinse 'Il Sonno della Ragione Genera Mostri' (1799)?", en:"Which Spanish painter painted 'The Sleep of Reason Produces Monsters' (1799)?", fr:"Quel peintre espagnol a peint 'Le Sommeil de la Raison Engendre des Monstres' (1799)?", de:"Welcher spanische Maler malte 'Der Schlaf der Vernunft gebiert Ungeheuer' (1799)?" },
+    opts: {
+      it:["Diego Velázquez","El Greco","Francisco Goya","Francisco de Zurbarán"],
+      en:["Diego Velázquez","El Greco","Francisco Goya","Francisco de Zurbarán"],
+      fr:["Diego Velázquez","El Greco","Francisco Goya","Francisco de Zurbarán"],
+      de:["Diego Velázquez","El Greco","Francisco Goya","Francisco de Zurbarán"]
+    },
+    correct: 2,
+    exp: { it:"Francisco Goya (1746–1828) è un artista di confine tra Illuminismo e Preromanticismo. 'Il Sonno della Ragione Genera Mostri' (Capricho n.43) critica l'irrazionalismo ma anche i limiti della ragione.", en:"Francisco Goya (1746–1828) is a boundary artist between Enlightenment and Pre-Romanticism. 'The Sleep of Reason Produces Monsters' (Capricho no. 43) criticizes irrationalism but also the limits of reason.", fr:"Francisco Goya (1746–1828) est un artiste frontière entre Lumières et Préromantisme.", de:"Francisco Goya (1746–1828) ist ein Grenzgänger zwischen Aufklärung und Vorromantik." }
+  },
+  {
+    q: { it:"Come si definisce la tendenza preromantica a trovare bellezza nel terrore e nell'oscuro?", en:"How is the pre-Romantic tendency to find beauty in terror and darkness defined?", fr:"Comment définit-on la tendance préromantique à trouver la beauté dans la terreur et l'obscurité?", de:"Wie wird die vorromantische Tendenz definiert, Schönheit in Terror und Dunkelheit zu finden?" },
+    opts: {
+      it:["Il Bello","Il Sublime","Il Patetico","Il Grottesco"],
+      en:["The Beautiful","The Sublime","The Pathetic","The Grotesque"],
+      fr:["Le Beau","Le Sublime","Le Pathétique","Le Grotesque"],
+      de:["Das Schöne","Das Erhabene","Das Pathetische","Das Groteske"]
+    },
+    correct: 1,
+    exp: { it:"Il Sublime (Burke, 1757; Kant, 1790) è la categoria estetica che indica la bellezza mista a terrore: ciò che è smisurato, oscuro, potente produce un piacere misto a paura.", en:"The Sublime (Burke, 1757; Kant, 1790) is the aesthetic category indicating beauty mixed with terror: that which is vast, dark, powerful produces pleasure mixed with fear.", fr:"Le Sublime (Burke, 1757; Kant, 1790) est la catégorie esthétique indiquant la beauté mêlée de terreur.", de:"Das Erhabene (Burke, 1757; Kant, 1790) ist die ästhetische Kategorie für Schönheit gemischt mit Terror." }
+  },
+  {
+    q: { it:"Quale autore italiano è noto per il poema satirico 'Il Giorno'?", en:"Which Italian author is known for the satirical poem 'Il Giorno'?", fr:"Quel auteur italien est connu pour le poème satirique 'Il Giorno'?", de:"Welcher italienische Autor ist für das satirische Gedicht 'Il Giorno' bekannt?" },
+    opts: {
+      it:["Ugo Foscolo","Vittorio Alfieri","Giuseppe Parini","Vincenzo Monti"],
+      en:["Ugo Foscolo","Vittorio Alfieri","Giuseppe Parini","Vincenzo Monti"],
+      fr:["Ugo Foscolo","Vittorio Alfieri","Giuseppe Parini","Vincenzo Monti"],
+      de:["Ugo Foscolo","Vittorio Alfieri","Giuseppe Parini","Vincenzo Monti"]
+    },
+    correct: 2,
+    exp: { it:"Giuseppe Parini (1729–1799) è autore del 'Il Giorno', poema satirico incompiuto che descrive la giornata vuota e frivola di un giovane aristocratico milanese, criticando la nobiltà decadente.", en:"Giuseppe Parini (1729–1799) is the author of 'Il Giorno', an unfinished satirical poem describing the empty, frivolous day of a young Milanese aristocrat, criticizing the decadent nobility.", fr:"Giuseppe Parini (1729–1799) est l'auteur de 'Il Giorno', poème satirique inachevé décrivant la journée vide et frivole d'un jeune aristocrate milanais.", de:"Giuseppe Parini (1729–1799) ist der Autor von 'Il Giorno', einem unvollendeten satirischen Gedicht über den leeren, frivolen Tag eines jungen mailändischen Aristokraten." }
+  },
+  {
+    q: { it:"Il preromanticismo si contrappone principalmente a quale corrente culturale del '700?", en:"Pre-Romanticism is primarily opposed to which cultural current of the 18th century?", fr:"Le préromantisme s'oppose principalement à quel courant culturel du XVIIIe siècle?", de:"Die Vorromantik widersetzt sich hauptsächlich welchem kulturellen Strömung des 18. Jahrhunderts?" },
+    opts: {
+      it:["Il Rinascimento","L'Illuminismo","Il Barocco","Il Manierismo"],
+      en:["The Renaissance","The Enlightenment","The Baroque","Mannerism"],
+      fr:["La Renaissance","Les Lumières","Le Baroque","Le Maniérisme"],
+      de:["Die Renaissance","Die Aufklärung","Der Barock","Der Manierismus"]
+    },
+    correct: 1,
+    exp: { it:"Il preromanticismo nasce come reazione all'Illuminismo: contro il primato della ragione, esso esalta il sentimento, l'intuizione e la forza dell'individuo.", en:"Pre-Romanticism arose as a reaction against the Enlightenment: against the primacy of reason, it exalts feeling, intuition, and the force of the individual.", fr:"Le préromantisme est né comme réaction contre les Lumières: contre la primauté de la raison, il exalte le sentiment, l'intuition et la force de l'individu.", de:"Die Vorromantik entstand als Reaktion auf die Aufklärung: Gegen den Vorrang der Vernunft preist sie Gefühl, Intuition und die Kraft des Individuums." }
+  },
+  {
+    q: { it:"Quale scrittore svedese/scandinavo influenzò il preromanticismo nordico con i temi della malinconia?", en:"Which Swedish/Scandinavian writer influenced Nordic pre-Romanticism with themes of melancholy?", fr:"Quel écrivain suédois/scandinave a influencé le préromantisme nordique avec des thèmes de mélancolie?", de:"Welcher schwedische/skandinavische Schriftsteller beeinflusste die nordische Vorromantik mit Melancholie-Themen?" },
+    opts: {
+      it:["Ibsen","Thomas Gray","Jean-Paul","Klopstock"],
+      en:["Ibsen","Thomas Gray","Jean-Paul","Klopstock"],
+      fr:["Ibsen","Thomas Gray","Jean-Paul","Klopstock"],
+      de:["Ibsen","Thomas Gray","Jean-Paul","Klopstock"]
+    },
+    correct: 3,
+    exp: { it:"Friedrich Gottlieb Klopstock (1724–1803) è una figura chiave del preromanticismo tedesco-nordico: esaltò il germanesimo, la libertà e la grandiosità della natura con una vena malinconica e religiosa.", en:"Friedrich Gottlieb Klopstock (1724–1803) is a key figure of German-Nordic pre-Romanticism: he exalted Germanism, freedom, and the grandeur of nature with a melancholic and religious vein.", fr:"Friedrich Gottlieb Klopstock (1724–1803) est une figure clé du préromantisme germano-nordique.", de:"Friedrich Gottlieb Klopstock (1724–1803) ist eine Schlüsselfigur der deutsch-nordischen Vorromantik." }
+  },
+  {
+    q: { it:"Quale opera di Rousseau è considerata un manifesto del sentimentalismo preromantico francese?", en:"Which work by Rousseau is considered a manifesto of French pre-Romantic sentimentalism?", fr:"Quelle œuvre de Rousseau est considérée comme un manifeste du sentimentalisme préromantique français?", de:"Welches Werk Rousseaus gilt als Manifest des französischen vorromantischen Sentimentalismus?" },
+    opts: {
+      it:["Il Contratto Sociale","Julie, ou la Nouvelle Héloïse","L'Emilio","Le Confessioni"],
+      en:["The Social Contract","Julie, ou la Nouvelle Héloïse","Emile","The Confessions"],
+      fr:["Le Contrat Social","Julie, ou la Nouvelle Héloïse","L'Émile","Les Confessions"],
+      de:["Der Gesellschaftsvertrag","Julie, ou la Nouvelle Héloïse","Émile","Die Bekenntnisse"]
+    },
+    correct: 1,
+    exp: { it:"La 'Nouvelle Héloïse' (1761) è un romanzo epistolare che esalta l'amore, il sentimento e la natura svizzera come specchio dell'anima. È il principale manifesto del sentimentalismo preromantico di Rousseau.", en:"'La Nouvelle Héloïse' (1761) is an epistolary novel that exalts love, feeling, and Swiss nature as a mirror of the soul. It is the principal manifesto of Rousseau's pre-Romantic sentimentalism.", fr:"La 'Nouvelle Héloïse' (1761) est un roman épistolaire qui exalte l'amour, le sentiment et la nature suisse comme miroir de l'âme.", de:"'La Nouvelle Héloïse' (1761) ist ein Briefroman, der Liebe, Gefühl und die Schweizer Natur als Spiegel der Seele preist." }
+  },
+  {
+    q: { it:"Come si chiama il fenomeno per cui il romanzo di Goethe 'Werther' causò suicidi per emulazione?", en:"What is the phenomenon called whereby Goethe's 'Werther' caused copycat suicides?", fr:"Comment s'appelle le phénomène par lequel le 'Werther' de Goethe a causé des suicides par émulation?", de:"Wie nennt man das Phänomen, durch das Goethes 'Werther' Nachahmungssuizide verursachte?" },
+    opts: {
+      it:["Fenomeno Goethe","Effetto Werther","Sindrome di Stendhal","Effetto Ossian"],
+      en:["Goethe Effect","Werther Effect","Stendhal Syndrome","Ossian Effect"],
+      fr:["Effet Goethe","Effet Werther","Syndrome de Stendhal","Effet Ossian"],
+      de:["Goethe-Effekt","Werther-Effekt","Stendhal-Syndrom","Ossian-Effekt"]
+    },
+    correct: 1,
+    exp: { it:"L'«Effetto Werther» descrive il fenomeno di suicidi per emulazione scatenato dalla pubblicazione del romanzo di Goethe nel 1774. Il termine è ancora usato oggi in psicologia e sociologia.", en:"The 'Werther Effect' describes the copycat suicide phenomenon triggered by Goethe's novel published in 1774. The term is still used today in psychology and sociology.", fr:"L'«Effet Werther» décrit le phénomène de suicides par émulation déclenché par la publication du roman de Goethe en 1774. Le terme est encore utilisé aujourd'hui.", de:"Der «Werther-Effekt» beschreibt das Phänomen der Nachahmungssuizide, das durch Goethes 1774 veröffentlichten Roman ausgelöst wurde. Der Begriff wird heute noch verwendet." }
+  }
+];
+
+let quizState = {
+  current: 0,
+  answers: new Array(20).fill(null),
+  selected: new Array(20).fill(null)
+};
+
+function initQuiz() {
+  quizState = { current: 0, answers: new Array(20).fill(null), selected: new Array(20).fill(null) };
+  renderQuizProgress();
+  renderQuizQuestion();
+  document.getElementById('quiz-score').style.display = 'none';
+  document.getElementById('quiz-main').style.display = 'block';
+}
+
+function renderQuizProgress() {
+  const el = document.getElementById('quiz-progress');
+  el.innerHTML = '';
+  quizData.forEach((_, i) => {
+    const dot = document.createElement('div');
+    dot.className = 'quiz-dot';
+    if (quizState.answers[i] !== null) {
+      dot.classList.add(quizState.answers[i] ? 'correct' : 'wrong');
+    } else if (quizState.selected[i] !== null) {
+      dot.classList.add('answered');
+    }
+    if (i === quizState.current) dot.style.outline = '2px solid var(--ink)';
+    el.appendChild(dot);
+  });
+}
+
+function renderQuizQuestion() {
+  const q = quizData[quizState.current];
+  const lang = currentLang;
+  document.getElementById('quiz-num').textContent = `${currentLang === 'it' ? 'Domanda' : currentLang === 'en' ? 'Question' : currentLang === 'fr' ? 'Question' : 'Frage'} ${quizState.current + 1} / ${quizData.length}`;
+  document.getElementById('quiz-q').textContent = q.q[lang];
+  
+  const optsEl = document.getElementById('quiz-opts');
+  optsEl.innerHTML = '';
+  
+  q.opts[lang].forEach((opt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'quiz-opt';
+    btn.textContent = opt;
+    
+    if (quizState.selected[quizState.current] !== null) {
+      btn.disabled = true;
+      if (i === q.correct) btn.classList.add('correct');
+      else if (i === quizState.selected[quizState.current]) btn.classList.add('wrong');
+    } else {
+      btn.onclick = () => selectAnswer(i);
+    }
+    optsEl.appendChild(btn);
+  });
+  
+  const fb = document.getElementById('quiz-fb');
+  if (quizState.selected[quizState.current] !== null) {
+    fb.style.display = 'block';
+    const isCorrect = quizState.answers[quizState.current];
+    fb.className = 'quiz-feedback show ' + (isCorrect ? 'ok' : 'ko');
+    fb.textContent = q.exp[lang];
+  } else {
+    fb.style.display = 'none';
+  }
+  
+  document.getElementById('btn-prev').disabled = quizState.current === 0;
+  document.getElementById('btn-next').textContent = quizState.current === quizData.length - 1 
+    ? (lang === 'it' ? 'Risultati ' : lang === 'en' ? 'Results ' : lang === 'fr' ? 'Résultats ' : 'Ergebnisse ')
+    : (lang === 'it' ? 'Avanti ' : lang === 'en' ? 'Next ' : lang === 'fr' ? 'Suivant ' : 'Weiter ');
+  
+  renderQuizProgress();
+}
+
+function selectAnswer(i) {
+  const q = quizData[quizState.current];
+  quizState.selected[quizState.current] = i;
+  quizState.answers[quizState.current] = (i === q.correct);
+  renderQuizQuestion();
+}
+
+function quizNav(dir) {
+  const next = quizState.current + dir;
+  if (next < 0) return;
+  if (next >= quizData.length) {
+    showScore();
+    return;
+  }
+  quizState.current = next;
+  renderQuizQuestion();
+}
+
+function showScore() {
+  const score = quizState.answers.filter(a => a === true).length;
+  const total = quizData.length;
+  const lang = currentLang;
+  
+  document.getElementById('quiz-main').style.display = 'none';
+  document.getElementById('quiz-score').style.display = 'block';
+  document.getElementById('score-display').textContent = `${score} / ${total}`;
+  
+  let msg = '';
+  if (lang === 'it') {
+    if (score >= 18) msg = ' Eccellente! Sei un vero esperto del preromanticismo!';
+    else if (score >= 14) msg = ' Molto bene! Conosci bene il movimento preromantico.';
+    else if (score >= 10) msg = ' Buono! Ripassando qualche sezione puoi migliorare ancora.';
+    else msg = ' Continua a studiare! Rileggi le sezioni e riprova.';
+  } else if (lang === 'en') {
+    if (score >= 18) msg = ' Excellent! You are a true pre-Romanticism expert!';
+    else if (score >= 14) msg = ' Very good! You know the pre-Romantic movement well.';
+    else if (score >= 10) msg = ' Good! Reviewing some sections will help you improve.';
+    else msg = ' Keep studying! Re-read the sections and try again.';
+  } else if (lang === 'fr') {
+    if (score >= 18) msg = ' Excellent! Vous êtes un vrai expert du préromantisme!';
+    else if (score >= 14) msg = ' Très bien! Vous connaissez bien le mouvement préromantique.';
+    else if (score >= 10) msg = ' Bien! Revoir quelques sections vous aidera à progresser.';
+    else msg = ' Continuez à étudier! Relisez les sections et réessayez.';
+  } else {
+    if (score >= 18) msg = ' Ausgezeichnet! Sie sind ein echter Vorromantik-Experte!';
+    else if (score >= 14) msg = ' Sehr gut! Sie kennen die vorromantische Bewegung gut.';
+    else if (score >= 10) msg = ' Gut! Das Überarbeiten einiger Abschnitte wird Ihnen helfen.';
+    else msg = ' Weiter lernen! Lesen Sie die Abschnitte erneut und versuchen Sie es wieder.';
+  }
+  document.getElementById('score-msg').textContent = msg;
+  document.querySelector('#quiz-score button').textContent = lang === 'it' ? 'Ricomincia' : lang === 'en' ? 'Restart' : lang === 'fr' ? 'Recommencer' : 'Neu starten';
+}
+
+function restartQuiz() {
+  initQuiz();
+}
+
+// Init
+initQuiz();
+</script></body></html>
